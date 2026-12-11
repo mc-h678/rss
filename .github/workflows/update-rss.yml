@@ -8,6 +8,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: update-rss
@@ -16,6 +18,11 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
     steps:
       - name: Repository laden
         uses: actions/checkout@v4
@@ -39,3 +46,19 @@ jobs:
             git commit -m "RSS aktualisieren"
             git push
           fi
+
+      - name: Veröffentlichungsordner erstellen
+        run: |
+          mkdir public
+          cp rss.xml public/rss.xml
+          touch public/.nojekyll
+          echo '<!DOCTYPE html><html lang="de"><head><meta charset="UTF-8"><title>EXPRESS FC RSS</title></head><body><h1>EXPRESS – 1. FC Köln RSS</h1><p><a href="rss.xml">RSS-Feed abonnieren</a></p></body></html>' > public/index.html
+
+      - name: Pages-Dateien bereitstellen
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+      - name: GitHub Pages veröffentlichen
+        id: deployment
+        uses: actions/deploy-pages@v4
