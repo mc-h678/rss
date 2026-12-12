@@ -1,7 +1,23 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-12T20:57:44.468757+00:00",
+  "updated": "2026-12-12T22:11:46.884283+00:00",
   "items": [
+    {
+      "title": "Bastion Müngersdorf soll halten: Daheim stark, auswärts blank: FC vor Leipzig",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-empfaengt-leipzig-heimstaerke-soll-halten-1-1437581",
+      "description": "Der 1. FC Köln hat zu Hause kaum Schwächen, in der Fremde wartet er seit mehr als 14 Monaten auf einen Sieg. Jetzt kommt Leipzig zum letzten Heimspiel des Jahres. Hält die Festung?",
+      "image": "https://static.express.de/__images/2026/12/10/323e43fe-a9ec-4f1b-98cb-b143642d8fd6.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-12T23:00:20+01:00",
+      "modified": "2026-12-12T23:00:20+01:00"
+    },
+    {
+      "title": "Botschaft an sein Idol: Mikey Moore lüftet Jubel-Geheimnis",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-mikey-moore-lueftet-jubel-geheimnis-1438832",
+      "description": "Nach seinem Doppelpack für den 1. FC Köln gegen Leipzig verrät Mikey Moore, dass sein besonderer Torjubel eine Hommage an Heung-Min Son ist.",
+      "image": "https://static.express.de/__images/2026/12/12/c6833a1c-9910-466b-9f69-77ec036051c0.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-12T22:12:21+01:00",
+      "modified": "2026-12-12T22:12:21+01:00"
+    },
     {
       "title": "„Das ist Real Madrid!“: Hamann schwärmt vom FC – und befeuert Trainer-Diskussion",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/hamann-schwaermt-vom-fc-und-befeuert-trainer-diskussion-in-leipzig-1438827",
@@ -625,14 +641,6 @@
       "image": "https://static.express.de/__images/2023/02/01/edf01c9e-bc23-4e8b-9074-c2e12371f00b.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=2036c69806d074646f9a2b5f3a7546e4",
       "published": "2023-02-02T12:05:11.000Z",
       "modified": "2023-02-02T12:05:11.000Z"
-    },
-    {
-      "title": "FC-Heimkehrer: Diese Spieler wechselten nach ihrem Abgang noch mal nach Köln",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-diese-spieler-kehrten-nach-ihrem-abgang-wieder-zurueck-103376",
-      "description": "Die Verbundenheit, die viele Kölnerinnen und Kölner zu ihrer Stadt empfinden, ist oft schwer in Worte zu fassen. Wer die Domstadt jedoch aus beruflichen Gründen verlässt, kommt gerne irgendwann zurück. Das gilt auch für Fußballer.",
-      "image": "https://static.express.de/__images/2022/07/22/39b95430-a5fe-492f-b59b-8f497908f4bb.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=a0c39f5820a1ca1772ed0079034d3a5b",
-      "published": "2022-12-24T16:57:55.000Z",
-      "modified": "2022-12-24T16:57:55.000Z"
     }
   ]
 }
