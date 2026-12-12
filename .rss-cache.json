@@ -1,6 +1,6 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-12T22:11:46.884283+00:00",
+  "updated": "2026-12-12T23:28:42.877863+00:00",
   "items": [
     {
       "title": "Bastion Müngersdorf soll halten: Daheim stark, auswärts blank: FC vor Leipzig",
@@ -249,6 +249,14 @@
       "image": "https://static.express.de/__images/2026/12/10/1b7e9bba-6ba7-42a3-b354-a11cc61c4450.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-10T18:00:00+01:00",
       "modified": "2026-12-10T18:00:00+01:00"
+    },
+    {
+      "title": "Wiedersehen für Urbig?: FC-Keeper Schwäbe auf Bayern-Liste",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-fc-bayern-hat-marvin-schwaebe-auf-der-liste-2-1437197",
+      "description": "Bei den Bayern wird die Neuer-Nachfolge geplant, und der 1. FC Köln könnte betroffen sein. Mit Schwäbe steht ein FC-Star auf der Liste, der Urbig bestens kennt.",
+      "image": "https://static.express.de/__images/2026/12/10/1b7e9bba-6ba7-42a3-b354-a11cc61c4450.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-10T17:00:00+01:00",
+      "modified": "2026-12-10T17:00:00+01:00"
     },
     {
       "title": "Geißbock-Comeback beim FC: Hennes darf endlich wieder mitfiebern",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2022/07/12/6c40e1ea-6650-4c00-ace8-42e205c22d9e.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=9dca9a30e370dfa0b4604e1bf3805f92",
       "published": "2023-12-26T12:01:00.000Z",
       "modified": "2023-12-26T12:01:00.000Z"
-    },
-    {
-      "title": "Geplatzte Transfers: Echte Hochkaräter: Diese Stars wären beinahe beim 1. FC Köln gelandet",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/transfer-geplatzt-stars-die-fast-zum-1-fc-koeln-wechselten-431629",
-      "description": "Manche Träume erfüllen sich, manche nicht. Dies musste die Gefolgschaft von Union Berlin kürzlich im Fall Isco feststellen. Aber auch die FC-Fans musste in Sachen Transfers schon das ein oder andere Mal in die Röhre schauen.",
-      "image": "https://static.express.de/__images/2023/02/01/edf01c9e-bc23-4e8b-9074-c2e12371f00b.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=2036c69806d074646f9a2b5f3a7546e4",
-      "published": "2023-02-02T12:05:11.000Z",
-      "modified": "2023-02-02T12:05:11.000Z"
     }
   ]
 }
