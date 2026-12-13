@@ -1,6 +1,6 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-13T04:47:05.913873+00:00",
+  "updated": "2026-12-13T07:00:33.590452+00:00",
   "items": [
     {
       "title": "Bastion Müngersdorf soll halten: Daheim stark, auswärts blank: FC vor Leipzig",
@@ -113,6 +113,14 @@
       "image": "https://static.express.de/__images/2026/12/11/f76bf388-458d-475a-9606-a294f87b37da.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-12T10:02:00+01:00",
       "modified": "2026-12-12T10:02:00+01:00"
+    },
+    {
+      "title": "Was Sie im TV nicht sahen: Hennes feiert Comeback, Leipzig-Fans bleiben daheim",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-randnotizen-beim-4-1-sieg-gegen-leipzig-1438826",
+      "description": "Beim 4:1 des 1. FC Köln gegen RB Leipzig passierte abseits der Kameras einiges. Die Verletzten standen Spalier, der Gästeblock blieb leer und Hennes IX. war zurück.",
+      "image": "https://static.express.de/__images/2026/12/12/541ce58a-71fe-4d6e-9c25-4626488c3231.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-12T07:00:00+01:00",
+      "modified": "2026-12-12T07:00:00+01:00"
     },
     {
       "title": "Neue Marktwerte draußen: Malek El Mala macht großen Sprung",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2023/07/03/9e2f8cd0-c312-4cad-a949-24e88f01d4c0.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=480fb28671e7088f051ccac5429706f6",
       "published": "2024-03-02T11:44:00.000Z",
       "modified": "2024-03-02T11:44:00.000Z"
-    },
-    {
-      "title": "Rot und Weiß: Welches war das schönste? Alle FC-Heimtrikots der vergangenen 25 Jahre in der Übersicht",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-alle-heimtrikots-der-vergangenen-25-jahre-102350",
-      "description": "Mal ein wenig verspielter, mal ein wenig schlichter: die Trikots des 1. FC Köln aus den zurückliegenden 25 Jahren in der Bildergalerie.",
-      "image": "https://static.express.de/__images/2022/07/12/6c40e1ea-6650-4c00-ace8-42e205c22d9e.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=9dca9a30e370dfa0b4604e1bf3805f92",
-      "published": "2023-12-26T12:01:00.000Z",
-      "modified": "2023-12-26T12:01:00.000Z"
     }
   ]
 }
