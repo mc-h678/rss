@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-13T18:00:27.214116+00:00",
+  "updated": "2026-12-13T19:47:09.143263+00:00",
   "items": [
+    {
+      "title": "„Du bist Weltmeister“: FC-Profi feiert historischen Erfolg seines Bruders",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-paul-okon-engstlers-bruder-wird-u17-weltmeister-1439355",
+      "description": "Die italienische U17-Nationalmannschaft ist Weltmeister – und ein FC-Profi freut sich darüber sehr!",
+      "image": "https://static.express.de/__images/2026/12/13/56a1e83b-fc80-4eac-a512-a4e91a2253b9.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-13T20:20:32+01:00",
+      "modified": "2026-12-13T20:20:32+01:00"
+    },
     {
       "title": "„Hier, um etwas zu bewegen“: FC-Youngster feiert Wagner-Premiere",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-youngster-yacobi-feiert-bundesliga-debuet-1439128",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/08/15/d102b530-cfd2-45b6-ae39-f23a9cbd8602.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=d3a9e724f2183e08d4b0a408ef8da28a",
       "published": "2026-08-16T13:41:03.000Z",
       "modified": "2026-08-16T13:41:03.000Z"
-    },
-    {
-      "title": "Wackelt Köln-Leihe?: FC-Kandidat spielt sich bei seinem Trainer ins Rampenlicht",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/wackelt-koeln-leihe-mikey-moore-spielt-sich-in-tottenham-ins-rampenlicht-1350005",
-      "description": "Die anvisierte Leihe von Mikey Moore wird für den 1. FC Köln zur Hängepartie. Bei seinem Trainer in Tottenham sammelt der junge Engländer aktuell Punkte.",
-      "image": "https://static.express.de/__images/2026/08/15/a33fa07f-dd60-4e5c-8c6e-5eb85a064cdc.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=db157f71f65fd7f3f26ff04742380d11",
-      "published": "2026-08-16T13:40:29.000Z",
-      "modified": "2026-08-16T13:40:29.000Z"
     }
   ]
 }
