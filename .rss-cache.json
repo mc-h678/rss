@@ -1,7 +1,23 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-13T12:02:42.514023+00:00",
+  "updated": "2026-12-13T13:57:00.416606+00:00",
   "items": [
+    {
+      "title": "Nach Einwechslung gegen Leipzig: Mensah kommt und macht dicht",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-gideon-mensah-ueberzeugt-nach-einwechslung-1439127",
+      "description": "Der 1. FC Köln schlägt RB Leipzig 4:1, und ein Mann hat fast drei Monate keine Bundesliga-Minute gespielt. Dann kommt er – und räumt auf.",
+      "image": "https://static.express.de/__images/2026/12/13/e4bc8a0c-db26-420a-95d5-5668d92375a7.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-13T14:28:07+01:00",
+      "modified": "2026-12-13T14:28:07+01:00"
+    },
+    {
+      "title": "„Muss ich ausblenden“: Eine solche Trainer-Stimmung gab es in Köln noch nie",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/so-eine-trainerstimmung-gab-s-beim-fc-noch-nie-muss-ich-ausblenden-1439029",
+      "description": "Beim 1. FC Köln steht Trainer René Wagner trotz eines Sieges gegen Leipzig weiter in der Kritik. Sportchef Thomas Kessler setzt auf Ruhe.",
+      "image": "https://static.express.de/__images/2026/12/13/2c52eef9-affe-466f-a364-76052b5be8b9.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-13T14:01:00+01:00",
+      "modified": "2026-12-13T14:01:00+01:00"
+    },
     {
       "title": "„Wäre wieder alles für den Arsch“: Fans feiern FC und haben klare Forderung",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-reaktionen-der-fans-nach-4-1-gegen-rb-leipzig-1439005",
@@ -625,22 +641,6 @@
       "image": "https://static.express.de/__images/2023/06/01/5a6ec6de-1361-4286-80ad-4ca6779850a8.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=ed217cea2f05c50f37a7fe2bfe84f5f7",
       "published": "2024-12-17T13:27:27.000Z",
       "modified": "2024-12-17T13:27:27.000Z"
-    },
-    {
-      "title": "Viele Eigengewächse im Köln-Kader: Wie lange laufen die Verträge der FC-Profis?",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-wie-lange-laufen-die-vertraege-der-profis-559320",
-      "description": "Wegen der Transfersperre muss der 1. FC Köln in der Saison 2024/25 vermehrt auf Spieler aus der eigenen Jugend setzen. So lange haben die Profis im FC-Kader noch Vertrag.",
-      "image": "https://static.express.de/__images/2024/10/01/11fa9338-0fd2-4799-8391-44d24339bada.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=96bae54e479fb90bb544c687f30c42a1",
-      "published": "2024-07-13T14:48:00.000Z",
-      "modified": "2024-07-13T14:48:00.000Z"
-    },
-    {
-      "title": "England-Flucht trotz Platz drei, Rettungs-Jubel: Die Karriere von Gerhard Struber in Bildern",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/die-karriere-von-fc-trainer-gerhard-struber-in-bildern-bg-808261",
-      "description": "Gerhard Struber wird als neuer Trainer des 1. FC Köln gehandelt! Wie die Trainerkarriere von Gerhard Struber bisher verlief, siehst du hier in der Bildergalerie.",
-      "image": "https://static.express.de/__images/2024/06/10/2a3dd5f5-ceed-4c73-88d1-92825adc885f.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=eb618a94bb498e73804c87060bc76843",
-      "published": "2024-06-10T14:44:58.000Z",
-      "modified": "2024-06-10T14:44:58.000Z"
     }
   ]
 }
