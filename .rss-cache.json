@@ -1,7 +1,23 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-14T09:36:01.272942+00:00",
+  "updated": "2026-12-14T11:52:11.488315+00:00",
   "items": [
+    {
+      "title": "Völlig unzufrieden: FC-Profi bereitet Abgang vor: Trennung von Berater",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/abgang-beim-1-fc-koeln-waldschmidt-trennt-sich-von-berater-1439590",
+      "description": "Luca Waldschmidt will den 1. FC Köln im Winter verlassen. Der Stürmer hat sich von seinem Berater getrennt, um seine Karriere neu auszurichten.",
+      "image": "https://static.express.de/__images/2026/12/14/b77f9da2-4c80-4c52-86bf-984f1f6085d1.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-14T11:11:17+01:00",
+      "modified": "2026-12-14T11:11:17+01:00"
+    },
+    {
+      "title": "FC-Gala gegen Leipzig begeistert: „Der 1. FC Köln ist die beste Mannschaft der Welt“",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/fc-podcast-der-1-fc-koeln-ist-die-beste-mannschaft-der-welt-1439574",
+      "description": "Nach dem 4:1-Sieg gegen Leipzig zeigt sich der 1. FC Köln im Rhein-Energie-Stadion in starker Form und begeistert mit spielerischen Kombinationen.",
+      "image": "https://static.express.de/__images/2026/12/14/7a61ed7d-126d-4051-90f7-42f078631381.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-14T11:08:19+01:00",
+      "modified": "2026-12-14T11:08:19+01:00"
+    },
     {
       "title": "„Ich bin ganz ehrlich“: Letzte Chance, den Fluch zu brechen",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-ein-jahr-ohne-auswaertssieg-letzte-chance-mainz-1439362",
@@ -625,22 +641,6 @@
       "image": "https://static.express.de/__images/2026/08/16/8af65b51-3096-437b-ad46-1ebab8d6e15a.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=a4f5afe5f208711e7c9c4c6774d2e819",
       "published": "2026-08-16T19:17:38.000Z",
       "modified": "2026-08-16T19:17:38.000Z"
-    },
-    {
-      "title": "Zweiter Test: Flop-Stürmer schießt FC ab – Sorgen um Doppelpacker",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/zweiter-test-flop-stuermer-schiesst-fc-ab-sorgen-um-doppelpacker-1350551",
-      "description": "Der 1. FC Köln absolvierte eine Woche vor dem Start in den DFB-Pokal einen Doppeltest gegen den SC Paderborn. Nach der Pleite im ersten Vergleich ging auch der zweite in die Hose.",
-      "image": "https://static.express.de/__images/2026/08/16/1bc62ff7-8300-4291-ad7e-10e51f12f8d1.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=b7d3ef9350def2a312dcaf8871ab2609",
-      "published": "2026-08-16T16:23:53.000Z",
-      "modified": "2026-08-16T16:23:53.000Z"
-    },
-    {
-      "title": "Im Duell um Tabellenführung: FC-U21 kassiert erste Saison-Niederlage",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-u21-kassiert-erste-saison-niederlage-1350516",
-      "description": "Der U21 des 1. FC Köln winkte zum Abschluss des 3. Spieltags die Tabellenführung. Doch der Kölner Nachwuchs musste sich deutlich geschlagen geben.",
-      "image": "https://static.express.de/__images/2026/08/16/45332119-4730-45d3-af2c-80ba5ef98ed9.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=02840a4ffa5c06da199b7278847d3b09",
-      "published": "2026-08-16T16:08:12.000Z",
-      "modified": "2026-08-16T16:08:12.000Z"
     }
   ]
 }
