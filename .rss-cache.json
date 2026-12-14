@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-14T11:52:11.488315+00:00",
+  "updated": "2026-12-14T13:50:32.194450+00:00",
   "items": [
+    {
+      "title": "Termin am Geißbockheim: Was läuft da? Ex-El-Mala-Berater mit Star-Anwalt beim FC",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-ex-berater-der-el-mala-brueder-mit-anwalt-am-geissbockheim-1439630",
+      "description": "Der ehemalige Berater der El-Mala-Brüder erschien mit einem Star-Anwalt am Geißbockheim. Es gibt Spekulationen über mögliche Forderungen beim FC.",
+      "image": "https://static.express.de/__images/2026/12/14/76809254-70a9-4acb-b7a4-6dd824017da9.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-14T13:56:23+01:00",
+      "modified": "2026-12-14T13:56:23+01:00"
+    },
     {
       "title": "Völlig unzufrieden: FC-Profi bereitet Abgang vor: Trennung von Berater",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/abgang-beim-1-fc-koeln-waldschmidt-trennt-sich-von-berater-1439590",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/08/16/90e6603f-bf57-4297-ae09-8478e0525001.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=b2678a54e63cde9bc53ea08d5ff8f84c",
       "published": "2026-08-16T21:53:57.000Z",
       "modified": "2026-08-16T21:53:57.000Z"
-    },
-    {
-      "title": "Nach geplatztem El-Mala-Deal: Engländer machen bei FC-Flirt ernst",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/nach-geplatztem-el-mala-deal-englaender-machen-bei-fc-flirt-ernst-1350682",
-      "description": "Der 1. FC Köln zeigte Interesse an einem polnischen Top-Talent. Doch den zieht es nun wohl nach England.",
-      "image": "https://static.express.de/__images/2026/08/16/8af65b51-3096-437b-ad46-1ebab8d6e15a.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=a4f5afe5f208711e7c9c4c6774d2e819",
-      "published": "2026-08-16T19:17:38.000Z",
-      "modified": "2026-08-16T19:17:38.000Z"
     }
   ]
 }
