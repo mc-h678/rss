@@ -1,7 +1,23 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-14T15:52:06.025796+00:00",
+  "updated": "2026-12-14T17:33:46.683811+00:00",
   "items": [
+    {
+      "title": "Ex-Trainer feiert „Hochgeschwindigkeitszug“: FC-Trio begeistert alle Experten",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/fc-trio-begeistert-alle-experten-ex-trainer-lobt-drei-raketen-1440024",
+      "description": "Nach dem Sieg gegen Leipzig lobt Ewald Lienen die Kölner Offensive. Er bezeichnet das Trio als Hochgeschwindigkeitszug und hofft auf Stabilität.",
+      "image": "https://static.express.de/__images/2026/12/14/db97e314-e956-46ff-beed-f2c59292fa53.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-14T17:31:21+01:00",
+      "modified": "2026-12-14T17:31:21+01:00"
+    },
+    {
+      "title": "Poker um Millionen?: Ex-El-Mala-Berater beim FC: Jetzt spricht sein Anwalt",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/ex-berater-der-el-malas-am-geissbockheim-jetzt-spricht-sein-anwalt-1439950",
+      "description": "Der Ex-Berater der Gebrüder El Mala war mit seinem Anwalt beim 1. FC Köln zu Gast. Es geht um offene Fragen zu künftigen Provisionen.",
+      "image": "https://static.express.de/__images/2026/12/14/5591db2c-195d-4dee-a46f-1768745b62b0.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-14T16:53:57+01:00",
+      "modified": "2026-12-14T16:53:57+01:00"
+    },
     {
       "title": "Abfindung für FC?: Kwasniok-Gespräche mit Zweitligist – diese Hürden gibt es",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-kwasniok-gespraeche-mit-zweitligist-diese-huerden-gibt-es-1439863",
@@ -625,22 +641,6 @@
       "image": "https://static.express.de/__images/2026/08/17/1e8153d7-bfea-471f-a0ee-0465acf99320.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=de5d37a087204c4e2268b1cc832dccc4",
       "published": "2026-08-17T12:53:09.000Z",
       "modified": "2026-08-17T12:53:09.000Z"
-    },
-    {
-      "title": "„Stillstand“: Kessler legt nach Gegentor-Flut Finger in die Wunde",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-thomas-kessler-legt-nach-gegentor-flut-finger-in-die-wunde-1351012",
-      "description": "Der 1. FC Köln hat am Sonntag beide Spiele der Generalprobe in Paderborn verloren. Die Bosse legen den Finger in die Wunde.",
-      "image": "https://static.express.de/__images/2026/08/17/b2ab8674-50a3-4220-b141-12be1140da43.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=e7fb710f1d675261414d204fcc11cda0",
-      "published": "2026-08-17T10:38:37.000Z",
-      "modified": "2026-08-17T10:38:37.000Z"
-    },
-    {
-      "title": "„In der kommenden Woche“: Kessler kündigt FC-Transfers an",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/thomas-kessler-kuendigt-fc-transfers-an-in-der-kommenden-woche-1350637",
-      "description": "Gut eine Woche vor dem Pflichtspielstart hat der 1. FC Köln noch Kaderlücken. Thomas Kessler kündigt an, dass zeitnah auf Zugangsseite etwas passieren wird.",
-      "image": "https://static.express.de/__images/2026/08/16/ae816258-9a8c-43a9-8220-9e03d1be909d.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=19c80be2e013c2b25249ce6c205569e1",
-      "published": "2026-08-16T21:54:15.000Z",
-      "modified": "2026-08-16T21:54:15.000Z"
     }
   ]
 }
