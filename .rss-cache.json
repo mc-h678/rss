@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-14T17:33:46.683811+00:00",
+  "updated": "2026-12-14T19:21:19.193796+00:00",
   "items": [
+    {
+      "title": "FC-Torwart mit Brüchen: Schwäbe-Aus für den Rest des Jahres",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-marvin-schwaebe-faellt-fuer-rest-des-jahres-aus-1440187",
+      "description": "Der Kölner Torhüter Marvin Schwäbe fällt nach Medienberichten mit Rückenbrüchen für den Rest des Jahres aus und fehlt damit gegen Mainz.",
+      "image": "https://static.express.de/__images/2026/12/14/247f306e-c8f0-4023-9e1d-7e5fe138a11b.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-14T19:14:12+01:00",
+      "modified": "2026-12-14T19:14:12+01:00"
+    },
     {
       "title": "Ex-Trainer feiert „Hochgeschwindigkeitszug“: FC-Trio begeistert alle Experten",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/fc-trio-begeistert-alle-experten-ex-trainer-lobt-drei-raketen-1440024",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/08/17/fd9c383a-c6f7-4d90-a5dd-ea6de6dc3bd2.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=f8892a5d78509622d8d74344c4196140",
       "published": "2026-08-17T16:27:26.000Z",
       "modified": "2026-08-17T16:27:26.000Z"
-    },
-    {
-      "title": "Nach Kessler-Ansage: Top-Klub bereitet 60-Millionen-Angriff auf El Mala vor",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/top-klub-bereitet-60-millionen-angriff-auf-el-mala-vor-1351124",
-      "description": "Am Sonntag rechnete Thomas Kessler fest mit einem Verbleib von Said El Mala in Köln. Nun wird sich zeigen, wie viel diese Worte wert sind.",
-      "image": "https://static.express.de/__images/2026/08/17/1e8153d7-bfea-471f-a0ee-0465acf99320.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=de5d37a087204c4e2268b1cc832dccc4",
-      "published": "2026-08-17T12:53:09.000Z",
-      "modified": "2026-08-17T12:53:09.000Z"
     }
   ]
 }
