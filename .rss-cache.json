@@ -1,7 +1,23 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-14T04:16:48.006380+00:00",
+  "updated": "2026-12-14T06:34:23.531718+00:00",
   "items": [
+    {
+      "title": "Kommentar nach 4:1 gegen Leipzig: René Wagners Fingerzeig von Müngersdorf",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-ren-wagners-fingerzeig-richtung-moore-1439197",
+      "description": "Nach dem Sieg gegen Leipzig fordert Trainer René Wagner von Mikey Moore mehr Einsatz. Er bleibt seiner strengen Arbeitsphilosophie treu.",
+      "image": "https://static.express.de/__images/2026/12/13/cf78f9d5-9946-4d04-b217-bfe35c41139c.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-14T07:00:00+01:00",
+      "modified": "2026-12-14T07:00:00+01:00"
+    },
+    {
+      "title": "„Deutlicher Schritt nach vorne“: FC-Boss schwärmt von Kölns „Aggressive Leader“",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-tom-krauss-reift-zum-neuen-anfuehrer-1439343",
+      "description": "Tom Krauß hat sich beim 1. FC Köln zum Anführer entwickelt. Sportchef Thomas Kessler lobt die spielerische und taktische Reife des Mittelfeldspielers.",
+      "image": "https://static.express.de/__images/2026/12/13/51264465-d8fe-4015-9989-1a3ea858d433.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-14T07:00:00+01:00",
+      "modified": "2026-12-14T07:00:00+01:00"
+    },
     {
       "title": "„Du bist Weltmeister“: FC-Profi feiert historischen Erfolg seines Bruders",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-paul-okon-engstlers-bruder-wird-u17-weltmeister-1439355",
@@ -625,22 +641,6 @@
       "image": "https://static.express.de/__images/2026/08/16/0388fc41-7295-403c-95ec-454a45ce561c.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=610cab6f3df540d6a1ae673a0efb12b1",
       "published": "2026-08-16T13:49:35.000Z",
       "modified": "2026-08-16T13:49:35.000Z"
-    },
-    {
-      "title": "„Wie dämlich sind die denn?“: Klare Fan-Meinungen im FC-Poker um El Mala",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/klare-fan-meinungen-im-fc-poker-um-el-mala-wie-daemlich-sind-die-1349861",
-      "description": "Said El Mala wird nicht zu Borussia Dortmund wechseln, nachdem der Transfer-Poker den 1. FC Köln und seine Fans lange beschäftigt hatte. Entsprechend deutlich fällt die Meinung vieler Anhänger aus.",
-      "image": "https://static.express.de/__images/2026/08/15/1aa25cba-60ae-427b-9821-d60448ed4ced.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=34afaccdb3a7211eda228da00fdcbf72",
-      "published": "2026-08-16T13:41:39.000Z",
-      "modified": "2026-08-16T13:41:39.000Z"
-    },
-    {
-      "title": "Zoff im Poker um El Mala: Leidet darunter die FC-Fanfreundschaft zum BVB?",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/zoff-um-el-mala-leidet-jetzt-die-fc-fanfreundschaft-zum-bvb-1349804",
-      "description": "Als Verhandlung unter Freunden lässt sich der Transfer-Poker zwischen dem 1. FC Köln und Borussia Dortmund nicht gerade bezeichnen. Hat das Auswirkungen auf die Fanlager?",
-      "image": "https://static.express.de/__images/2026/08/15/d102b530-cfd2-45b6-ae39-f23a9cbd8602.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=d3a9e724f2183e08d4b0a408ef8da28a",
-      "published": "2026-08-16T13:41:03.000Z",
-      "modified": "2026-08-16T13:41:03.000Z"
     }
   ]
 }
