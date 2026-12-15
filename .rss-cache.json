@@ -1,6 +1,6 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-15T14:24:49.942288+00:00",
+  "updated": "2026-12-15T16:05:02.104516+00:00",
   "items": [
     {
       "title": "Letzte Trainingswoche 2026: FC startet mit Sorgen um Verteidiger",
@@ -129,6 +129,14 @@
       "image": "https://static.express.de/__images/2026/12/14/3c60412e-91ce-4bc7-a45a-49d484099e08.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-14T09:57:22+01:00",
       "modified": "2026-12-14T09:57:22+01:00"
+    },
+    {
+      "title": "Nach Köln-Gala: Wagner schnappt sich FC-Profi – „Nicht immer den Fokus ...“",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/erhobener-finger-fc-coach-schnappte-sich-moore-trotz-gala-gegen-leipzig-1-1439139",
+      "description": "Doppelpack beim 4:1 des 1. FC Köln gegen RB Leipzig, doch nach dem Schlusspfiff gibt es keinen Applaus vom Trainer. Was Wagner seinem Jungstar auf dem Rasen sagt.",
+      "image": "https://static.express.de/__images/2026/12/12/2b0695cc-fb05-4a0d-bb99-c2312bee08b6.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-14T08:00:00+01:00",
+      "modified": "2026-12-14T08:00:00+01:00"
     },
     {
       "title": "Kommentar nach 4:1 gegen Leipzig: René Wagners Fingerzeig von Müngersdorf",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/08/18/52822e18-eb57-4ff9-b08e-604c4272c2b6.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=31083bd0a94531a344208691bc4c7a6e",
       "published": "2026-08-18T15:40:08.000Z",
       "modified": "2026-08-18T15:40:08.000Z"
-    },
-    {
-      "title": "„Kann die Liga verzücken“: TV-Experte schwärmt von FC-Neuzugang",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/sky-experte-hamann-schwaermt-von-fc-neuzugang-1351978",
-      "description": "Der 1. FC Köln hat sich im Sommer mit Reigan Heskey verstärkt und damit ein Ausrufezeichen auf dem Transfermarkt gesetzt. Ein TV-Experte glaubt, dass der junge Engländer die Bundesliga verzücken wird.",
-      "image": "https://static.express.de/__images/2026/08/08/b84918a5-4ecc-42f8-80ba-22d936c52a85.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=d1c647967cebae172c6b4bae25567331",
-      "published": "2026-08-18T14:26:53.000Z",
-      "modified": "2026-08-18T14:26:53.000Z"
     }
   ]
 }
