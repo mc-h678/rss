@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-15T04:33:55.394751+00:00",
+  "updated": "2026-12-15T06:35:12.683010+00:00",
   "items": [
+    {
+      "title": "„Diese 12 Sekunden sind Köln“: ARD-Duo huldigt FC: „Tiki-Taka in Müngersdorf“",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-ard-duo-huldigt-tiki-taka-in-muengersdorf-1440244",
+      "description": "Zwei Sportschau-Moderatoren loben einen Spielzug des 1. FC Köln gegen RB Leipzig als schönsten Angriff der Bundesliga-Wochen.",
+      "image": "https://static.express.de/__images/2026/12/14/14293ec6-d967-4ca9-9a56-5dffad36e7ee.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-15T07:09:00+01:00",
+      "modified": "2026-12-15T07:09:00+01:00"
+    },
     {
       "title": "Was nicht im TV zu sehen war: Hennes feiert Comeback, Leipzig-Fans bleiben daheim",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/fc-gala-gegen-leipzig-was-im-tv-nicht-zu-sehen-war-1-1438826",
@@ -91,18 +99,18 @@
       "modified": "2026-12-14T09:57:22+01:00"
     },
     {
-      "title": "„Deutlicher Schritt nach vorne“: FC-Boss schwärmt von Kölns „Aggressive Leader“",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-tom-krauss-reift-zum-neuen-anfuehrer-1439343",
-      "description": "Tom Krauß hat sich beim 1. FC Köln zum Anführer entwickelt. Sportchef Thomas Kessler lobt die spielerische und taktische Reife des Mittelfeldspielers.",
-      "image": "https://static.express.de/__images/2026/12/13/51264465-d8fe-4015-9989-1a3ea858d433.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-14T07:00:00+01:00",
-      "modified": "2026-12-14T07:00:00+01:00"
-    },
-    {
       "title": "Kommentar nach 4:1 gegen Leipzig: René Wagners Fingerzeig von Müngersdorf",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-ren-wagners-fingerzeig-richtung-moore-1439197",
       "description": "Nach dem Sieg gegen Leipzig fordert Trainer René Wagner von Mikey Moore mehr Einsatz. Er bleibt seiner strengen Arbeitsphilosophie treu.",
       "image": "https://static.express.de/__images/2026/12/13/cf78f9d5-9946-4d04-b217-bfe35c41139c.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-14T07:00:00+01:00",
+      "modified": "2026-12-14T07:00:00+01:00"
+    },
+    {
+      "title": "„Deutlicher Schritt nach vorne“: FC-Boss schwärmt von Kölns „Aggressive Leader“",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-tom-krauss-reift-zum-neuen-anfuehrer-1439343",
+      "description": "Tom Krauß hat sich beim 1. FC Köln zum Anführer entwickelt. Sportchef Thomas Kessler lobt die spielerische und taktische Reife des Mittelfeldspielers.",
+      "image": "https://static.express.de/__images/2026/12/13/51264465-d8fe-4015-9989-1a3ea858d433.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-14T07:00:00+01:00",
       "modified": "2026-12-14T07:00:00+01:00"
     },
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/08/17/33fa8ace-59ed-48be-8ba8-7f77a46edc40.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=9d0f879eda54a6dddaa355c9772db68d",
       "published": "2026-08-17T22:58:17.000Z",
       "modified": "2026-08-17T22:58:17.000Z"
-    },
-    {
-      "title": "„Keine 50 Millionen wert“: Bockiger El Mala? Rekordprofi legt sich fest",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/bockiger-el-mala-beim-fc-rekordprofi-legt-sich-fest-1351209",
-      "description": "Hat sich bei Said El Mala der BVB verpokert – oder doch der 1. FC Köln? Nils Petersen hat eine eindeutige Meinung.",
-      "image": "https://static.express.de/__images/2026/08/17/f84d9322-e7aa-4b1f-8cf6-5098370061bb.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=29b19986c9e3cb2aa1670fd811cde2dd",
-      "published": "2026-08-17T20:59:33.000Z",
-      "modified": "2026-08-17T20:59:33.000Z"
     }
   ]
 }
