@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-15T10:45:44.565895+00:00",
+  "updated": "2026-12-15T12:26:50.261964+00:00",
   "items": [
+    {
+      "title": "„Hätte ich ihm nicht mehr zugetraut“: TV-Moderator leistet Abbitte bei FC-Profi",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/tv-moderator-leistet-abbitte-bei-fc-profi-nicht-mehr-zugetraut-1440610",
+      "description": "Nach seinem starken Auftritt gegen RB Leipzig erhält Torwart Ron-Robert Zieler viel Lob von Sky-Experten, die ihre Meinung über ihn revidieren.",
+      "image": "https://static.express.de/__images/2026/12/15/439fdcb9-05f4-45fc-912b-9f57924a3455.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-15T13:16:02+01:00",
+      "modified": "2026-12-15T13:16:02+01:00"
+    },
     {
       "title": "Auslands-Angebot keine Option: Trotz Netto-Verlockung: FC-Torwart sagt Klub ab",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/fc-torwart-sagt-lukratives-auslands-angebot-ab-1440429",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/08/18/86094554-6d77-4bc3-b0e9-59d4eba42588.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=e6283e900e17277c91a564d54da1f2ea",
       "published": "2026-08-18T10:06:26.000Z",
       "modified": "2026-08-18T10:06:26.000Z"
-    },
-    {
-      "title": "„Fast schon fahrlässig“: Deutliche BVB-Kritik nach FC-Poker um El Mala",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/bvb-kritik-nach-fc-poker-um-el-mala-fast-schon-fahrlaessig-1351585",
-      "description": "Borussia Dortmund hat sich final aus den Verhandlungen um Said El Mala verabschiedet, dabei ging es am Ende nur noch um Kleinigkeiten. Das sorgt für kritische Worte über das BVB-Vorgehen.",
-      "image": "https://static.express.de/__images/2026/08/17/2d42fe3a-bb42-42a3-8f5e-b1feb331ff48.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy&s=3c9dfe3cd3b8dd9eca8005e2b1d71c23",
-      "published": "2026-08-18T07:02:00.000Z",
-      "modified": "2026-08-18T07:02:00.000Z"
     }
   ]
 }
