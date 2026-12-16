@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-16T05:12:13.487333+00:00",
+  "updated": "2026-12-16T06:10:13.127570+00:00",
   "items": [
+    {
+      "title": "Kein Showdown vor Gericht: FC und Kwasniok begraben den Gehalts-Zoff",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/kein-showdown-vor-gericht-fc-koeln-und-lukas-kwasniok-beenden-gehalts-zoff-1441176",
+      "description": "Der Rechtsstreit zwischen dem 1. FC Köln und Ex-Trainer Lukas Kwasniok ist beigelegt. Der Coach orientiert sich neu und wird bei einem Zweitligisten gehandelt.",
+      "image": "https://static.express.de/__images/2026/03/23/f6b58e8d-4ca4-4dbb-9c9a-f2ecbff111b4.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-16T06:56:00+01:00",
+      "modified": "2026-12-16T06:56:00+01:00"
+    },
     {
       "title": "Teure Prozesse: Wie der 1. FC Köln vor Gericht immer wieder unterliegt",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-teure-niederlagen-und-prozesse-vor-gericht-1440625",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/08/2f6c0d72-49cc-43cd-8f2d-e46791622173.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-08T13:56:00+01:00",
       "modified": "2026-12-08T13:56:00+01:00"
-    },
-    {
-      "title": "Trainingsstart vor Leipzig: Zwei FC-Rückkehrer und zwei Ausfälle",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-zwei-fc-profis-vor-leipzig-duell-zurueck-im-training-1435179",
-      "description": "Vor dem Heimspiel gegen RB Leipzig kehren zwei FC-Profis ins Training zurück, während der Einsatz von Luka Lochoshvili und Marvin Schwäbe fraglich ist.",
-      "image": "https://static.express.de/__images/2026/12/08/52b1ef8e-b5c8-4902-931b-b45c64180974.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-08T11:07:17+01:00",
-      "modified": "2026-12-08T11:07:17+01:00"
     }
   ]
 }
