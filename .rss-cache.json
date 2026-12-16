@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-16T10:46:17.824896+00:00",
+  "updated": "2026-12-16T11:41:27.595688+00:00",
   "items": [
+    {
+      "title": "Frühschicht nach FC-Feier: Kultfan begrüßt Moore mit Double-Tüte",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/fruehschicht-nach-fc-feier-kultfan-begruesst-moore-mit-double-tuete-1441529",
+      "description": "Nach einer besinnlichen Weihnachtsfeier bereitete sich der 1. FC Köln auf das letzte Spiel des Jahres gegen Mainz 05 vor.",
+      "image": "https://static.express.de/__images/2026/12/16/88a40766-f955-4567-a7ac-300a6c1a8243.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-16T11:48:34+01:00",
+      "modified": "2026-12-16T11:48:34+01:00"
+    },
     {
       "title": "FC-Sorgen vor Mainz – Moore nach Trainings-Abbruch: Das ist der Stand",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-mikey-moore-bricht-training-ab-das-ist-der-stand-1441337",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/09/97bc709c-cde5-4142-b7a4-b2ad8d9f306e.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-09T11:27:45+01:00",
       "modified": "2026-12-09T11:27:45+01:00"
-    },
-    {
-      "title": "„Nicht mit kaltem Kaffee zufriedengeben“: Littbarski stellt FC-Entwicklung in Frage",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-legende-littbarski-stellt-fc-entwicklung-in-frage-1435529",
-      "description": "Pierre Littbarski äußert Zweifel an der Entwicklung des 1. FC Köln unter Trainer René Wagner und fordert Verstärkungen für die Defensive",
-      "image": "https://static.express.de/__images/2026/12/08/27a5b22b-e6c2-4c57-8c47-671caa22523d.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-09T07:01:00+01:00",
-      "modified": "2026-12-09T07:01:00+01:00"
     }
   ]
 }
