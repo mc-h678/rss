@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-16T16:33:58.690356+00:00",
+  "updated": "2026-12-16T17:29:56.821402+00:00",
   "items": [
+    {
+      "title": "Nach Systemumstellung: FC prüft Plan-Änderung bei Wintertransfers",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-plan-aenderung-bei-stuermersuche-im-winter-1441618",
+      "description": "Nach der Systemumstellung prüft der 1. FC Köln, ob eine Stürmerverpflichtung im Winter angesichts knapper Finanzen und neuer taktischer Pläne nötig ist.",
+      "image": "https://static.express.de/__images/2026/12/16/35e7cb7d-c5e5-4d9d-b382-b76311be6bcc.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-16T18:01:00+01:00",
+      "modified": "2026-12-16T18:01:00+01:00"
+    },
     {
       "title": "Ganze Liga beneidet FC: El Mala scherzt über Moore: „Eigentlich hassen wir uns“",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/el-mala-scherzt-ueber-fc-kollege-moore-eigentlich-hassen-wir-uns-1441751",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/05/29/744f5ee8-efee-48d7-8097-4c79d073f439.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-10T07:00:00+01:00",
       "modified": "2026-12-10T07:00:00+01:00"
-    },
-    {
-      "title": "Klare Kante aus Köln: FC reagiert auf AfD-Coup: „Ihr seid nicht allein“",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-reagiert-nach-afd-wahl-in-sachsen-anhalt-1436679",
-      "description": "Nach der Wahl von Ulrich Siegmund zum Regierungschef in Sachsen-Anhalt setzt der 1. FC Köln ein deutliches Zeichen gegen Spaltung und Hass. Der Verein betont seine Werte.",
-      "image": "https://static.express.de/__images/2026/12/09/e3053a5d-0a08-4b60-b8e6-6990f3338987.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-09T20:11:05+01:00",
-      "modified": "2026-12-09T20:11:05+01:00"
     }
   ]
 }
