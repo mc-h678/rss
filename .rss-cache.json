@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-16T08:52:18.687803+00:00",
+  "updated": "2026-12-16T09:48:47.028791+00:00",
   "items": [
+    {
+      "title": "BVB-Debüt mit 17 Jahren: FC lehnte Talent ab – dann Wechsel nach Gladbach",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/bvb-debuet-fc-lehnte-talent-ab-dann-wechsel-nach-gladbach-1441387",
+      "description": "Der 1. FC Köln lehnte Jan-Luca Riedl einst ab. Heute feiert das Kölner Talent beim BVB sein Profi-Debüt und überzeugt als Abwehr-Juwel.",
+      "image": "https://static.express.de/__images/2026/12/16/345e2840-4522-40bf-b948-b994c8d19587.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-16T09:55:17+01:00",
+      "modified": "2026-12-16T09:55:17+01:00"
+    },
     {
       "title": "Kein Showdown vor Gericht: FC und Kwasniok begraben den Gehalts-Zoff",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/kein-showdown-vor-gericht-fc-koeln-und-lukas-kwasniok-beenden-gehalts-zoff-1441176",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/08/a39468d9-95ee-48e7-8b73-a6be168230ae.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-08T14:02:00+01:00",
       "modified": "2026-12-08T14:02:00+01:00"
-    },
-    {
-      "title": "„In jedem Training der Beste“: FC-Stürmer begeistert von Bankdrücker",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/fc-stuermer-bewundert-bankdruecker-in-jedem-training-der-beste-1435095",
-      "description": "Luca Waldschmidt überzeugt im Training des 1. FC Köln mit seiner Technik. Sein linker Fuß gilt als besonders torgefährlich.",
-      "image": "https://static.express.de/__images/2026/12/08/2f6c0d72-49cc-43cd-8f2d-e46791622173.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-08T13:56:00+01:00",
-      "modified": "2026-12-08T13:56:00+01:00"
     }
   ]
 }
