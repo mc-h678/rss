@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-17T08:47:23.495789+00:00",
+  "updated": "2026-12-17T09:44:12.225807+00:00",
   "items": [
+    {
+      "title": "„Hat mir sehr weitergeholfen“: FC-Star El Mala schwärmt von seinem Ex-Trainer",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/said-el-mala-schwaermt-von-viktoria-koeln-und-ex-trainer-1442051",
+      "description": "FC-Profi Said El Mala blickt positiv auf seine Zeit bei Viktoria Köln zurück und lobt die Arbeit seines ehemaligen Trainers Marian Wilhelm",
+      "image": "https://static.express.de/__images/2026/12/16/1aa241d3-3269-4e70-8f76-5b9d5922d2bd.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-17T10:00:00+01:00",
+      "modified": "2026-12-17T10:00:00+01:00"
+    },
     {
       "title": "FC-Zukunft: Fans machen Druck: „Erwarten, dass die Prüfung zeitnah beginnt“",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-fans-machen-druck-und-fordern-rueckkehr-zum-e-v-1441912",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/10/6f866c18-0daf-4e3f-9bf6-617af55fdd8c.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-10T10:03:00+01:00",
       "modified": "2026-12-10T10:03:00+01:00"
-    },
-    {
-      "title": "FC-Schreck und Statistik-Dämpfer: Warum Leipzig Kölns Angstgegner ist",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/statistik-daempfer-fc-empfaengt-mit-rb-leipzig-einen-angstgegner-1436722",
-      "description": "Vor dem Duell gegen RB Leipzig belastet eine bittere Statistik den 1. FC Köln. Besonders Christoph Baumgartner gilt als Schreck für die Kölner.",
-      "image": "https://static.express.de/__images/2026/12/09/fe8a7b46-23d2-48d5-9ac2-412ac3e64cea.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-10T07:06:00+01:00",
-      "modified": "2026-12-10T07:06:00+01:00"
     }
   ]
 }
