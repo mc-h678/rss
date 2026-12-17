@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-17T13:52:58.613229+00:00",
+  "updated": "2026-12-17T14:44:43.454686+00:00",
   "items": [
+    {
+      "title": "„Komponente, die helfen kann“: Wagner macht Angreifer Startelf-Hoffnung",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-startelf-hoffnung-fuer-ache-1442723",
+      "description": "Vor dem Auswärtsspiel in Mainz macht Trainer Wagner dem Angreifer Ache Hoffnung auf einen Startelf-Einsatz beim 1. FC Köln",
+      "image": "https://static.express.de/__images/2026/12/17/e87f81a4-10d5-4b8a-82e8-9743f681dd73.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-17T15:06:05+01:00",
+      "modified": "2026-12-17T15:06:05+01:00"
+    },
     {
       "title": "FC in Mainz: Wagner mit Schwäbe-Prognose – Verteidiger kein Kader-Thema",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-verteidiger-kein-kader-kandidat-fuer-mainz-1442675",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/10/7f57c0ff-bc48-441a-8103-567239c288e8.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-10T13:59:00+01:00",
       "modified": "2026-12-10T13:59:00+01:00"
-    },
-    {
-      "title": "Neue Marktwerte draußen: Malek El Mala macht großen Sprung",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-neue-marktwerte-fuer-malek-und-said-el-mala-1437113",
-      "description": "Der 1. FC Köln ist auf dem Papier 164,05 Millionen Euro schwer, 6,35 Millionen mehr als zuvor. Doch bei den Profis gibt es Gewinner und bittere Verlierer.",
-      "image": "https://static.express.de/__images/2026/12/10/ee6b2d90-5ddc-4602-83c8-52a46f570e14.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-10T13:16:32+01:00",
-      "modified": "2026-12-10T13:16:32+01:00"
     }
   ]
 }
