@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-17T16:37:59.108533+00:00",
+  "updated": "2026-12-17T17:29:54.431580+00:00",
   "items": [
+    {
+      "title": "Rückblick auf turbulentes Jahr: Wagner verrät: Nach diesem Spiel war der Druck am größten",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-wagner-blickt-auf-turbulentes-jahr-zurueck-1442773",
+      "description": "René Wagner blickt auf ein turbulentes Jahr beim 1. FC Köln zurück und verrät, wann der Druck auf ihn als Cheftrainer am größten war.",
+      "image": "https://static.express.de/__images/2026/12/06/39899c52-59ae-44d1-8dcb-2acf38c2bcd5.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-17T18:00:00+01:00",
+      "modified": "2026-12-17T18:00:00+01:00"
+    },
     {
       "title": "„Komponente, die helfen kann“: Wagner macht Angreifer Startelf-Hoffnung",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-startelf-hoffnung-fuer-ache-1442723",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/10/f96ca0cb-4509-4899-af72-c8d637a04bee.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-10T14:54:23+01:00",
       "modified": "2026-12-10T14:54:23+01:00"
-    },
-    {
-      "title": "Trainer zeigte ihm Kinder im Rollstuhl – dreimal Bruch im Rücken: Ex-FC-Profi packt aus",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/ex-fc-profi-packt-aus-trainer-zeigte-ihm-kinder-im-rollstuhl-1437006",
-      "description": "Er kommt aus der Jugend des 1. FC Köln und spielt heute Champions League. Im Podcast erzählt Ismail Jakobs, was ihn fast gestoppt hätte und wie ein Trainer ihn wachrüttelte.",
-      "image": "https://static.express.de/__images/2026/12/10/7f57c0ff-bc48-441a-8103-567239c288e8.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-10T13:59:00+01:00",
-      "modified": "2026-12-10T13:59:00+01:00"
     }
   ]
 }
