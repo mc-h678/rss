@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-18T12:45:25.062697+00:00",
+  "updated": "2026-12-18T13:48:46.722203+00:00",
   "items": [
+    {
+      "title": "Reporter landete im Pool: Toni Schumacher berichtet von witziger Interview-Panne",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/reporter-im-pool-toni-schumacher-berichtet-von-interview-panne-1443620",
+      "description": "Die FC-Legende Toni Schumacher gewährt Einblicke in seinen Alltag im Kölner Süden, der von Gartenarbeit, Ehrenämtern und familiären Ritualen geprägt ist.",
+      "image": "https://static.express.de/__images/2026/12/18/2a87a540-fe9d-4012-88e6-706792051d0e.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-18T14:21:19+01:00",
+      "modified": "2026-12-18T14:21:19+01:00"
+    },
     {
       "title": "Bei Moore-Abgang: FC mit Interesse an Griechen-Star",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-mit-interesse-an-griechen-star-1443388",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/10/4ca29065-13c9-4a89-aa6c-058a4ea8ae31.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-11T07:00:00+01:00",
       "modified": "2026-12-11T07:00:00+01:00"
-    },
-    {
-      "title": "Große Pläne vor den Toren der Stadt: Hürther Unternehmer macht Tempo für Kölner Frauenfußball",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-plan-fuer-frauen-zentrum-in-huerth-sorgt-fuer-wirbel-1437601",
-      "description": "Ein neues Leistungszentrum für den 1. FC Köln und eine moderne Halle für die Region: Der Hürther Mäzen Alfons Domma treibt ein ehrgeiziges Sportprojekt voran – und sorgt mit einer Rundmail für Bewegung hinter den Kulissen",
-      "image": "https://static.express.de/__images/2026/12/10/4fc3c445-d85f-4eef-b49a-5627b0fc7c6d.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-10T20:00:00+01:00",
-      "modified": "2026-12-10T20:00:00+01:00"
     }
   ]
 }
