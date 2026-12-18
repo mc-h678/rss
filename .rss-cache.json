@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-18T10:39:34.069286+00:00",
+  "updated": "2026-12-18T11:34:47.126347+00:00",
   "items": [
+    {
+      "title": "Bei Moore-Abgang: FC mit Interesse an Griechen-Star",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-mit-interesse-an-griechen-star-1443388",
+      "description": "Der 1. FC Köln bereitet sich auf einen möglichen Abschied von Mikey Moore vor und zeigt Interesse an dem griechischen Nationalspieler Christos Zafeiris.",
+      "image": "https://static.express.de/__images/2026/12/18/3d60cd20-c981-4242-a2de-10383b31d891.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-18T11:47:32+01:00",
+      "modified": "2026-12-18T11:47:32+01:00"
+    },
     {
       "title": "„Tut weh, sie zu sehen“: El Mala will in Mainz gleich zwei Flüche brechen",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-el-mala-will-in-mainz-zwei-flueche-brechen-1443307",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/10/4fc3c445-d85f-4eef-b49a-5627b0fc7c6d.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-10T20:00:00+01:00",
       "modified": "2026-12-10T20:00:00+01:00"
-    },
-    {
-      "title": "„Wirklich heftig“: Ex-FC-Profi lernte erst abseits von Köln, was Druck ist",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-ismail-jakobs-vergleicht-druck-bei-galatasaray-mit-koeln-1437354",
-      "description": "Der ehemalige FC-Profi Ismail Jakobs spricht über seine Zeit bei Galatasaray, den Druck in Istanbul und eine mögliche Rückkehr zum 1. FC Köln",
-      "image": "https://static.express.de/__images/2026/12/10/3bd33080-b820-40a3-b9a6-16e5e13c44e5.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-10T18:00:00+01:00",
-      "modified": "2026-12-10T18:00:00+01:00"
     }
   ]
 }
