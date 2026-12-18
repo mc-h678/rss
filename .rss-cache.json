@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-18T08:48:40.877671+00:00",
+  "updated": "2026-12-18T09:42:44.813207+00:00",
   "items": [
+    {
+      "title": "FC-Spielplan: Vier Spieltage terminiert – Derby-Termin steht fest",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/fc-spielplan-termin-fuer-derby-in-gladbach-steht-1316260",
+      "description": "Der 1. FC Köln greift in der Saison 2026/27 erneut in der Bundesliga und im DFB-Pokal an. Hier gibt es alle Spiele des FC im Überblick.",
+      "image": "https://static.express.de/__images/2026/11/05/c9c70c91-8a40-4765-b7a0-13757352d198.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-18T10:09:17+01:00",
+      "modified": "2026-12-18T10:09:17+01:00"
+    },
     {
       "title": "„Wollte mir diese Grenze nicht setzen“: Simpson-Pusey erklärt seinen Schritt zum FC",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/simpson-pusey-ueber-wechsel-zum-1-fc-koeln-das-ist-grossartig-1442860",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/10/1b7e9bba-6ba7-42a3-b354-a11cc61c4450.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-10T18:00:00+01:00",
       "modified": "2026-12-10T18:00:00+01:00"
-    },
-    {
-      "title": "Wiedersehen für Urbig?: FC-Keeper Schwäbe auf Bayern-Liste",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-fc-bayern-hat-marvin-schwaebe-auf-der-liste-2-1437197",
-      "description": "Bei den Bayern wird die Neuer-Nachfolge geplant, und der 1. FC Köln könnte betroffen sein. Mit Schwäbe steht ein FC-Star auf der Liste, der Urbig bestens kennt.",
-      "image": "https://static.express.de/__images/2026/12/10/1b7e9bba-6ba7-42a3-b354-a11cc61c4450.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-10T17:00:00+01:00",
-      "modified": "2026-12-10T17:00:00+01:00"
     }
   ]
 }
