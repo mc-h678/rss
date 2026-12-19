@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-19T11:01:59.582049+00:00",
+  "updated": "2026-12-19T11:58:29.203121+00:00",
   "items": [
+    {
+      "title": "„Nicht die beste Lösung“: Tottenham-Coach spricht über Moore-Zukunft",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-tottenham-trainer-aeussert-sich-zu-mikey-moore-1444227",
+      "description": "Nach starken Leistungen beim 1. FC Köln äußert sich Tottenham-Trainer Roberto De Zerbi zur Zukunft von Mikey Moore und einer möglichen Rückkehr",
+      "image": "https://static.express.de/__images/2026/12/19/55699b80-17d4-44c2-8615-13ed9dddaaa7.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-19T12:10:11+01:00",
+      "modified": "2026-12-19T12:10:11+01:00"
+    },
     {
       "title": "Wiedersehen mit Eric Martel: „Nicht jeder war happy“ über Wechsel vom FC nach Mainz",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-eric-martel-ueber-abschied-und-wechsel-nach-mainz-1444201",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/11/189da165-6ca5-44c3-a334-9c501eab0b56.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-11T13:53:24+01:00",
       "modified": "2026-12-11T13:53:24+01:00"
-    },
-    {
-      "title": "Bastion Müngersdorf soll halten: Daheim stark, auswärts blank: FC vor Leipzig",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-empfaengt-leipzig-heimstaerke-soll-halten-1437581",
-      "description": "Der 1. FC Köln hat zu Hause kaum Schwächen, in der Fremde wartet er seit mehr als 14 Monaten auf einen Sieg. Jetzt kommt Leipzig zum letzten Heimspiel des Jahres. Hält die Festung?",
-      "image": "https://static.express.de/__images/2026/12/10/323e43fe-a9ec-4f1b-98cb-b143642d8fd6.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-11T10:59:00+01:00",
-      "modified": "2026-12-11T10:59:00+01:00"
     }
   ]
 }
