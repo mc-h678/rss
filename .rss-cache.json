@@ -1,7 +1,31 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-19T12:44:24.500610+00:00",
+  "updated": "2026-12-19T13:36:52.418176+00:00",
   "items": [
+    {
+      "title": "Liveticker: 1. FC Köln will bei Mainz 05 den ersten Auswärtssieg des Jahres",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/live-1-fc-koeln-bei-fsv-mainz-05-im-ticker-1444236",
+      "description": "Der 1. FC Köln tritt zum Jahresabschluss beim FSV Mainz 05 an. Die Mannschaft will dabei den ersten Auswärtssieg der laufenden Saison einfahren.",
+      "image": "https://static.express.de/__images/2026/12/19/78c72db6-9634-4ae2-b91c-0b257a1d054e.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-19T14:25:41+01:00",
+      "modified": "2026-12-19T14:25:41+01:00"
+    },
+    {
+      "title": "Doppelschlag gegen Stuttgart: FC-Frauen schließen Erfolgs-Jahr mit Sieg ab",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-frauen-siegen-2-0-gegen-den-vfb-stuttgart-1444233",
+      "description": "Zum Jahresabschluss besiegen die FC-Frauen den VfB Stuttgart mit 2:0. Durch den Erfolg klettert das Team vorübergehend auf den fünften Tabellenplatz",
+      "image": "https://static.express.de/__images/2026/12/19/67592739-a61b-48ec-bcd3-4f1dd3c752c9.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-19T14:04:40+01:00",
+      "modified": "2026-12-19T14:04:40+01:00"
+    },
+    {
+      "title": "Gutes Omen?: FC-Fans schippern über den Rhein nach Mainz – Bosse dabei",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-fans-reisen-mit-schiff-zum-spiel-nach-mainz-1444271",
+      "description": "Mit einer Schiffstour nach Mainz wollen FC-Fans und Vereinsführung den Auswärtsfluch des 1. FC Köln beenden und auf einen Sieg hoffen.",
+      "image": "https://static.express.de/__images/2026/12/19/0433dc52-097b-42a8-8e8a-91ac481fb5a4.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-19T13:42:44+01:00",
+      "modified": "2026-12-19T13:42:44+01:00"
+    },
     {
       "title": "„Nicht die beste Lösung“: Tottenham-Coach spricht über Moore-Zukunft",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-tottenham-trainer-aeussert-sich-zu-mikey-moore-1444227",
@@ -617,30 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/11/a9abce3a-3116-4dbb-80d5-0174a657cc1a.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-11T15:52:49+01:00",
       "modified": "2026-12-11T15:52:49+01:00"
-    },
-    {
-      "title": "„Kein gutes Bild“: FC-Edelfan leidet – und äußert sich zur Trainer-Debatte",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-heiner-lauterbach-zur-trainer-debatte-1438179",
-      "description": "Der Schauspieler Heiner Lauterbach äußert sich zur aktuellen sportlichen Lage beim 1. FC Köln und spricht über die Debatte um Trainer René Wagner.",
-      "image": "https://static.express.de/__images/2026/12/11/3912c1ba-ddff-49ee-b1d8-c314c96ef180.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-11T15:26:59+01:00",
-      "modified": "2026-12-11T15:26:59+01:00"
-    },
-    {
-      "title": "Stimmung und Kritik: So geht FC-Mannschaft damit um – „oft darüber gesprochen“:",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-wie-geht-das-team-mit-kritik-und-stimmung-um-1438113",
-      "description": "Die Stimmung beim 1. FC Köln schwankt stark. Trainer René Wagner erklärt, wie er mit der Kritik umgeht und die junge Mannschaft stabilisieren will.",
-      "image": "https://static.express.de/__images/2026/12/11/3f2c8510-b4c6-4b15-840a-8d380ce122a0.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-11T14:52:04+01:00",
-      "modified": "2026-12-11T14:52:04+01:00"
-    },
-    {
-      "title": "„Keine schöne Situation“: Wagner vertagt Personal-Entscheidung",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-bangt-gegen-rb-leipzig-um-marvin-schwaebe-1438060",
-      "description": "Vor dem Heimspiel gegen RB Leipzig bangt der 1. FC Köln um den Einsatz von Torwart Marvin Schwäbe, der weiterhin unter Rückenproblemen leidet.",
-      "image": "https://static.express.de/__images/2026/12/11/189da165-6ca5-44c3-a334-9c501eab0b56.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-11T13:53:24+01:00",
-      "modified": "2026-12-11T13:53:24+01:00"
     }
   ]
 }
