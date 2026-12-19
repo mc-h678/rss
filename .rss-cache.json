@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-19T08:35:57.555092+00:00",
+  "updated": "2026-12-19T09:33:15.114309+00:00",
   "items": [
+    {
+      "title": "Wiedersehen mit Eric Martel: „Nicht jeder war happy“ über Wechsel vom FC nach Mainz",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-eric-martel-ueber-abschied-und-wechsel-nach-mainz-1444201",
+      "description": "Vor dem Wiedersehen mit dem FC spricht Eric Martel über seinen Wechsel nach Mainz und erklärt, warum er die Kölner verlassen musste.",
+      "image": "https://static.express.de/__images/2026/09/20/84ab7269-abed-4e30-8513-56f6f12bb98a.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-19T10:02:37+01:00",
+      "modified": "2026-12-19T10:02:37+01:00"
+    },
     {
       "title": "„Zentraler Spieler bei uns“: Mainz muss gegen den FC ohne Mittelfeld-Ass ran",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/mainz-gegen-den-1-fc-koeln-ohne-mittelfeld-ass-1443748",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/10/323e43fe-a9ec-4f1b-98cb-b143642d8fd6.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-11T10:59:00+01:00",
       "modified": "2026-12-11T10:59:00+01:00"
-    },
-    {
-      "title": "Kölner Gegner am Samstag: Leipzig-Wucht im Anmarsch: Wo liegen die Chancen des FC?",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-gegen-rb-leipzig-die-chancen-der-koelner-1437880",
-      "description": "Beim Spiel gegen RB Leipzig zeigen die Zahlen klar: Der FC trifft am Samstag auf ein Offensiv-Monster.",
-      "image": "https://static.express.de/__images/2026/12/11/b0a246c7-f590-4c9d-a781-afd56aee5c6d.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-11T10:16:18+01:00",
-      "modified": "2026-12-11T10:16:18+01:00"
     }
   ]
 }
