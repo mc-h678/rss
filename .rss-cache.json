@@ -1,7 +1,23 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-19T15:59:23.585830+00:00",
+  "updated": "2026-12-19T16:38:10.822995+00:00",
   "items": [
+    {
+      "title": "Auswärtsfluch bleibt: FC kämpft sich nach Tiefschlaf-Start zurück",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-2-2-remis-beim-fsv-mainz-05-nach-0-2-rueckstand-1444312",
+      "description": "Der 1. FC Köln holt nach einem 0:2-Rückstand beim FSV Mainz 05 noch einen Punkt. Trotz des Unentschiedens bleibt der Auswärtsfluch der Kölner bestehen.",
+      "image": "https://static.express.de/__images/2026/12/19/d722ea40-a166-4d9a-9cce-a311227e8cb6.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-19T17:26:28+01:00",
+      "modified": "2026-12-19T17:26:28+01:00"
+    },
+    {
+      "title": "FC-Noten: Licht und Schatten bei Comeback in Mainz",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-spielt-2-2-in-mainz-noten-gegen-mainz-05-1444297",
+      "description": "Der 1. FC Köln holt zum Jahresabschluss ein 2:2-Unentschieden in Mainz. Hier erfahren Sie, wie die Profis von René Wagner in der Einzelkritik abschnitten",
+      "image": "https://static.express.de/__images/2026/12/19/8f0120a1-95d5-45b8-bf75-2ffb86ac00da.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-19T17:25:54+01:00",
+      "modified": "2026-12-19T17:25:54+01:00"
+    },
     {
       "title": "Liveticker: 1. FC Köln will bei Mainz 05 den ersten Auswärtssieg des Jahres",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/live-1-fc-koeln-bei-fsv-mainz-05-im-ticker-1444236",
@@ -625,22 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/11/079f8229-c411-4bde-b794-2ed2c5492cdb.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-11T16:55:33+01:00",
       "modified": "2026-12-11T16:55:33+01:00"
-    },
-    {
-      "title": "Ex-FC-Talent sucht sein Glück: Von Köln nach Leipzig und aufs Abstellgleis",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-wie-laeuft-es-bei-max-finkgraefe-vor-rueckkehr-mit-rb-leipzig-1-1437930",
-      "description": "Max Finkgräfe wollte bei RB Leipzig durchstarten. Jetzt kommt er als Ersatzmann zurück nach Köln, nach einem Abend gegen Mainz, den er so schnell nicht vergessen wird.",
-      "image": "https://static.express.de/__images/2026/12/11/0cfadfeb-523a-4330-939a-baa7bb9e8bf0.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-11T16:36:00+01:00",
-      "modified": "2026-12-11T16:36:00+01:00"
-    },
-    {
-      "title": "„Nachteil für mich“: Leipzig-Trainer hat eine Sorge vor FC-Duell",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/nachteil-fuer-mich-leipzig-trainer-hat-eine-sorge-vor-fc-duell-1438212",
-      "description": "Vor dem Duell gegen den 1. FC Köln äußert RB-Trainer Martin Demichelis Sorgen wegen personeller Ausfälle und lobt die Stärke der Kölner.",
-      "image": "https://static.express.de/__images/2026/12/11/a9abce3a-3116-4dbb-80d5-0174a657cc1a.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-11T15:52:49+01:00",
-      "modified": "2026-12-11T15:52:49+01:00"
     }
   ]
 }
