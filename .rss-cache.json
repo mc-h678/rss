@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-20T16:51:05.855807+00:00",
+  "updated": "2026-12-20T17:47:23.513328+00:00",
   "items": [
+    {
+      "title": "18 Prozent Zweikämpfe gewonnen: Kessler erklärt: Fischer-Kick sorgt für Moore-Knick",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/fc-boss-kessler-erklaert-fischer-kick-sorgt-fuer-moore-knick-1444823",
+      "description": "Nach starken Leistungen beim 1. FC Köln hatte Mikey Moore in Mainz Schwierigkeiten. Sportchef Kessler erklärt den Grund für den Leistungsabfall.",
+      "image": "https://static.express.de/__images/2026/12/20/66b8527a-c4fc-4fa7-8b64-1d557243f472.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-20T18:00:00+01:00",
+      "modified": "2026-12-20T18:00:00+01:00"
+    },
     {
       "title": "„Polarisiert mit seinen Aktionen“: Wagner will FC-Profi aber nicht verändern",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/riskantes-spiel-wagner-will-fc-profi-nicht-veraendern-1444761",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/10/1b7e9bba-6ba7-42a3-b354-a11cc61c4450.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-12T16:36:20+01:00",
       "modified": "2026-12-12T16:36:20+01:00"
-    },
-    {
-      "title": "Köln - Leipzig im Ticker: FC führt früh – RB erhöht den Druck",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-live-bundesliga-spiel-gegen-rb-leipzig-im-ticker-1438675",
-      "description": "Der 1. FC Köln empfängt RB Leipzig zum letzten Heimspiel des Jahres. Trainer René Wagner will nach den jüngsten Auswärtsniederlagen punkten.",
-      "image": "https://static.express.de/__images/2026/12/12/64b95ddb-ec01-4c88-97ea-1ce4f1a73a41.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-12T15:43:56+01:00",
-      "modified": "2026-12-12T15:43:56+01:00"
     }
   ]
 }
