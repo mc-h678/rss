@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-20T11:01:26.528198+00:00",
+  "updated": "2026-12-20T11:58:22.387559+00:00",
   "items": [
+    {
+      "title": "Gewissheit nach MRT: FC-Verletzung hat Auswirkung auf Transfer-Plan",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-ragnar-ache-verletzt-auswirkung-auf-transfer-plan-1444669",
+      "description": "Nach der erneuten Muskelverletzung von Ragnar Ache plant der 1. FC Köln nun, sich auf der Stürmerposition nach Verstärkungen umzusehen.",
+      "image": "https://static.express.de/__images/2026/12/20/074c2864-61a9-499e-b8c3-83e66bc00639.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-20T12:00:11+01:00",
+      "modified": "2026-12-20T12:00:11+01:00"
+    },
     {
       "title": "Entscheidung gefallen: FC sortiert ersten Profi aus – Wechsel im Winter",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-sortiert-waldschmidt-aus-1-1444554",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/10/4fc3c445-d85f-4eef-b49a-5627b0fc7c6d.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-12T15:36:19+01:00",
       "modified": "2026-12-12T15:36:19+01:00"
-    },
-    {
-      "title": "„An einem Scheißtag!“: FC-Fans pesten gegen „neureichen Dosenfabrikanten“",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/koeln-fans-protestieren-gegen-rb-leipzig-an-einem-scheisstag-1438745",
-      "description": "Beim Heimspiel gegen RB Leipzig verzichteten die Fans des 1. FC Köln auf optische Unterstützung, um gegen das umstrittene Werbekonstrukt zu protestieren.",
-      "image": "https://static.express.de/__images/2026/12/12/49ac9577-ba7a-4af8-8cc5-fe95f89b1475.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-12T15:28:40+01:00",
-      "modified": "2026-12-12T15:28:40+01:00"
     }
   ]
 }
