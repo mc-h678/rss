@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-20T05:30:45.590854+00:00",
+  "updated": "2026-12-20T06:45:03.584015+00:00",
   "items": [
+    {
+      "title": "Im TV nicht zu sehen: Cooler FC-Trainer und mickriger Weihnachtsbaum in Mainz",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-randnotizen-zum-2-2-remis-in-mainz-1444433",
+      "description": "Der 1. FC Köln dreht in Mainz ein 0:2 zum 2:2. Der Auswärtssieg lässt trotzdem seit mehr als 14 Monaten auf sich warten. Und Wagner? Der lacht.",
+      "image": "https://static.express.de/__images/2026/12/19/adf175b2-bf49-4f8a-bbd1-20886aebdf4b.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-20T07:00:00+01:00",
+      "modified": "2026-12-20T07:00:00+01:00"
+    },
     {
       "title": "„Lassen Vorrunde anders aussehen“: Sky stellt Traum-Frage: Hamann benotet FC-Saison",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-dietmar-hamann-benotet-die-fc-vorrunde-1444395",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/11/f76bf388-458d-475a-9606-a294f87b37da.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-12T10:02:00+01:00",
       "modified": "2026-12-12T10:02:00+01:00"
-    },
-    {
-      "title": "Was Sie im TV nicht sahen: Hennes feiert Comeback, Leipzig-Fans bleiben daheim",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-randnotizen-beim-4-1-sieg-gegen-leipzig-1438826",
-      "description": "Beim 4:1 des 1. FC Köln gegen RB Leipzig passierte abseits der Kameras einiges. Die Verletzten standen Spalier, der Gästeblock blieb leer und Hennes IX. war zurück.",
-      "image": "https://static.express.de/__images/2026/12/12/541ce58a-71fe-4d6e-9c25-4626488c3231.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-12T07:00:00+01:00",
-      "modified": "2026-12-12T07:00:00+01:00"
     }
   ]
 }
