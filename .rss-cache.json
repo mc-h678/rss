@@ -1,7 +1,23 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-21T12:52:19.525162+00:00",
+  "updated": "2026-12-21T13:56:59.305787+00:00",
   "items": [
+    {
+      "title": "FC sucht neuen Stürmer: Das Problem mit Kölns Waldschmidt-Plan",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-luca-waldschmidt-soll-im-winter-gehen-doch-es-gibt-ein-problem-1445007",
+      "description": "Der 1. FC Köln möchte sich im Winter von Luca Waldschmidt trennen, um Gehalt zu sparen und einen neuen Stürmer für den verletzten Ragnar Ache zu finden",
+      "image": "https://static.express.de/__images/2026/12/20/015c089c-38f7-41fd-bd69-6acde94bd28b.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-21T14:04:00+01:00",
+      "modified": "2026-12-21T14:04:00+01:00"
+    },
+    {
+      "title": "Nur vier Punkte hinter Euro-Platz: FC-Boss: Nach turbulenten Wochen außergewöhnlich",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-vier-punkte-hinter-europa-nach-turbulenten-wochen-aussergewoehnlich-1445399",
+      "description": "Nach turbulenten Wochen zieht der 1. FC Köln ein positives Zwischenfazit. Sportchef Kessler sieht bei 17 Punkten eine gute Entwicklung des Teams",
+      "image": "https://static.express.de/__images/2026/12/21/4b9a3567-8e6f-46dd-91cb-68ca70ef8eb4.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-21T14:01:00+01:00",
+      "modified": "2026-12-21T14:01:00+01:00"
+    },
     {
       "title": "13 Jahre nach Köln-Abschied: Holger Stanislawski hat einen neuen Trainerjob",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/ex-fc-trainer-holger-stanislawski-hat-einen-neuen-trainerjob-1445435",
@@ -625,22 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/13/04bca740-e81b-4e0e-8423-d934a913bb30.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-13T11:28:45+01:00",
       "modified": "2026-12-13T11:28:45+01:00"
-    },
-    {
-      "title": "System-Opfer beim 1. FC Köln mit Tor-Bewerbung an Wagner",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/system-opfer-beim-1-fc-koeln-mit-tor-bewerbung-an-wagner-1438947",
-      "description": "Nach einer langen Durststrecke und Verletzungspause meldet sich Ragnar Ache mit einem Tor für den 1. FC Köln gegen RB Leipzig zurück.",
-      "image": "https://static.express.de/__images/2026/12/13/12491f65-ed90-493b-b1e3-cf2136aef0cb.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-13T09:41:00+01:00",
-      "modified": "2026-12-13T09:41:00+01:00"
-    },
-    {
-      "title": "Was nicht im TV zu sehen war: Hennes feiert Comeback, Leipzig-Fans bleiben daheim",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/fc-gala-gegen-leipzig-was-im-tv-nicht-zu-sehen-war-1438826",
-      "description": "Beim 4:1 des 1. FC Köln gegen RB Leipzig passierte abseits der Kameras einiges. Die Verletzten standen Spalier, der Gästeblock blieb leer und Hennes IX. war zurück.",
-      "image": "https://static.express.de/__images/2026/12/12/541ce58a-71fe-4d6e-9c25-4626488c3231.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-13T09:33:41+01:00",
-      "modified": "2026-12-13T09:33:41+01:00"
     }
   ]
 }
