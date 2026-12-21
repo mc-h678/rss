@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-21T15:44:47.880712+00:00",
+  "updated": "2026-12-21T16:43:07.962105+00:00",
   "items": [
+    {
+      "title": "Rückkehr nach Köln?: Neue Kaminski-Berichte dürften FC-Fans nicht gefallen",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/koeln-rueckkehr-neue-kaminski-berichte-duerften-fc-fans-nicht-gefallen-1445755",
+      "description": "Jakub Kaminski war in der vergangenen Saison einer der wichtigsten Spieler des 1. FC Köln. Nach seinem Wechsel nach Lissabon gibt es nun erneut Berichte um eine mögliche Rückkehr.",
+      "image": "https://static.express.de/__images/2026/12/21/2eb73f1f-3547-43be-a8d0-d351721262b7.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-21T17:11:47+01:00",
+      "modified": "2026-12-21T17:11:47+01:00"
+    },
     {
       "title": "Kölner Medizin-Hammer: FC-Ärzte verlassen Mediapark – das sind die Pläne",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/medizin-hammer-in-koeln-fc-aerzte-verlassen-mediapark-das-sind-die-plaene-1445707",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/12/2b0695cc-fb05-4a0d-bb99-c2312bee08b6.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-13T15:33:30+01:00",
       "modified": "2026-12-13T15:33:30+01:00"
-    },
-    {
-      "title": "Nach Einwechslung gegen Leipzig: Mensah kommt und macht dicht",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-gideon-mensah-ueberzeugt-nach-einwechslung-1439127",
-      "description": "Der 1. FC Köln schlägt RB Leipzig 4:1, und ein Mann hat fast drei Monate keine Bundesliga-Minute gespielt. Dann kommt er – und räumt auf.",
-      "image": "https://static.express.de/__images/2026/12/13/e4bc8a0c-db26-420a-95d5-5668d92375a7.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-13T14:28:07+01:00",
-      "modified": "2026-12-13T14:28:07+01:00"
     }
   ]
 }
