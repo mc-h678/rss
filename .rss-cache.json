@@ -1,7 +1,23 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-21T05:55:54.365106+00:00",
+  "updated": "2026-12-21T07:15:55.740154+00:00",
   "items": [
+    {
+      "title": "„Den Gedanken zuzulassen“: Nicht nur Tore: Das beeindruckt bei El Mala",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-said-el-mala-ueberzeugt-mit-auftreten-und-einstellung-1444832",
+      "description": "Said El Mala überzeugt beim 1. FC Köln nicht nur durch seine Trefferquote, sondern auch durch seine Einstellung und Selbstreflexion.",
+      "image": "https://static.express.de/__images/2026/12/20/966df905-3e90-40a3-8336-5cb66c390b2a.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-21T07:01:00+01:00",
+      "modified": "2026-12-21T07:01:00+01:00"
+    },
+    {
+      "title": "Kommentar zum FC: Gefallen, aufgestanden – ein sinnbildlicher Jahresabschluss",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-bilanz-nach-dem-ersten-halbjahr-der-saison-1444782",
+      "description": "Das 2:2 in Mainz spiegelt die Achterbahnfahrt des 1. FC Köln wider. Ob der junge Kader und die neue Führung dem Druck standhalten, bleibt offen.",
+      "image": "https://static.express.de/__images/2026/12/20/1bee0d33-0a10-4d35-a61b-4221c9524dd4.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-21T07:00:00+01:00",
+      "modified": "2026-12-21T07:00:00+01:00"
+    },
     {
       "title": "2:2 zum Jahresabschluss: So habt ihr die FC-Profis gegen Mainz bewertet",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-fan-noten-nach-2-2-gegen-mainz-05-1445052",
@@ -625,22 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/12/00d5c811-adc0-4e72-8cde-5713f2ef778a.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-12T17:33:52+01:00",
       "modified": "2026-12-12T17:33:52+01:00"
-    },
-    {
-      "title": "Köln feiert Party: Moore-Gala! FC verpasst Leipzig eine kalte Brause",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/gala-von-mikey-moore-1-fc-koeln-verpasst-rb-leipzig-kalte-brause-1438764",
-      "description": "Der 1. FC Köln hat RB Leipzig mit einem 4:1-Sieg überrascht. Mit einer starken Leistung kletterten die Kölner vorerst auf den elften Tabellenplatz.",
-      "image": "https://static.express.de/__images/2026/12/12/82a37d24-38c3-4600-b458-0e4c7dc7bade.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-12T17:22:55+01:00",
-      "modified": "2026-12-12T17:22:55+01:00"
-    },
-    {
-      "title": "Ein Oldie und ein Youngster: Zwei FC-Einsen bei nächster Heim-Gala",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-noten-und-einzelkritik-gegen-rb-leipzig-1438738",
-      "description": "Der 1. FC Köln feiert einen 4:1-Heimsieg gegen RB Leipzig. Hier gibt es die Einzelkritik und die Noten für die Profis von René Wagner.",
-      "image": "https://static.express.de/__images/2026/12/12/51b9cbcb-70a0-4870-88d8-1e60583ba5ee.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-12T17:21:46+01:00",
-      "modified": "2026-12-12T17:21:46+01:00"
     }
   ]
 }
