@@ -1,7 +1,23 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-22T08:00:18.457146+00:00",
+  "updated": "2026-12-22T09:17:49.511787+00:00",
   "items": [
+    {
+      "title": "Nach versöhnlichem Jahresabschluss: Alvermanns Bekenntnis zu FC-Trainer René Wagner",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-joerg-alvermann-staerkt-trainer-ren-wagner-1446020",
+      "description": "Vizepräsident Jörg Alvermann stärkt René Wagner den Rücken. Er betont, dass der Trainer beim 1. FC Köln intern nie zur Debatte stand.",
+      "image": "https://static.express.de/__images/2026/12/17/f4da5ac6-c45a-4181-b525-04381fae3c99.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-22T10:00:00+01:00",
+      "modified": "2026-12-22T10:00:00+01:00"
+    },
+    {
+      "title": "Nach Ache-Verletzung: FC auf Stürmersuche – Nationalspieler im Visier?",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-auf-stuermersuche-winter-transfer-aus-monaco-1446223",
+      "description": "Der 1. FC Köln sondiert den Transfermarkt nach einem neuen Stürmer. Dabei soll der Däne Mika Biereth in den Fokus der Kölner gerückt sein.",
+      "image": "https://static.express.de/__images/2026/12/22/2c64d083-f766-4729-9939-eecec9968895.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-22T09:28:07+01:00",
+      "modified": "2026-12-22T09:28:07+01:00"
+    },
     {
       "title": "Stadionpläne im Kölner Norden: FC weist Überlegungen zu Ford-Gelände zurück",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-kein-stadionbau-auf-ford-gelaende-in-niehl-1446018",
@@ -625,22 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/13/cf78f9d5-9946-4d04-b217-bfe35c41139c.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-14T07:00:00+01:00",
       "modified": "2026-12-14T07:00:00+01:00"
-    },
-    {
-      "title": "„Deutlicher Schritt nach vorne“: FC-Boss schwärmt von Kölns „Aggressive Leader“",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-tom-krauss-reift-zum-neuen-anfuehrer-1439343",
-      "description": "Tom Krauß hat sich beim 1. FC Köln zum Anführer entwickelt. Sportchef Thomas Kessler lobt die spielerische und taktische Reife des Mittelfeldspielers.",
-      "image": "https://static.express.de/__images/2026/12/13/51264465-d8fe-4015-9989-1a3ea858d433.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-14T07:00:00+01:00",
-      "modified": "2026-12-14T07:00:00+01:00"
-    },
-    {
-      "title": "„Du bist Weltmeister“: FC-Profi feiert historischen Erfolg seines Bruders",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-paul-okon-engstlers-bruder-wird-u17-weltmeister-1439355",
-      "description": "Die italienische U17-Nationalmannschaft ist Weltmeister – und ein FC-Profi freut sich darüber sehr!",
-      "image": "https://static.express.de/__images/2026/12/13/56a1e83b-fc80-4eac-a512-a4e91a2253b9.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-13T20:20:32+01:00",
-      "modified": "2026-12-13T20:20:32+01:00"
     }
   ]
 }
