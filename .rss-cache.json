@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-22T14:45:51.873461+00:00",
+  "updated": "2026-12-22T15:43:19.594477+00:00",
   "items": [
+    {
+      "title": "Neuer Vertrag zu Weihnachten: Julia Schiffarth bleibt dem 1. FC Köln treu",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-julia-schiffarth-verlaengert-vertrag-bis-2028-1446731",
+      "description": "Die Offensivspielerin Julia Schiffarth hat ihren Vertrag bei den FC-Frauen vorzeitig bis zum Sommer 2028 verlängert und bleibt dem Verein treu.",
+      "image": "https://static.express.de/__images/2026/12/22/ee541311-3e9b-4647-886e-e4657e8fd05a.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-22T16:03:47+01:00",
+      "modified": "2026-12-22T16:03:47+01:00"
+    },
     {
       "title": "Ernüchternde Bilanz der Leihspieler: Ein FC-Talent seit einem Jahr außen vor",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-ernuechternde-bilanz-der-leihspieler-1446368",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/02/20/2d14873b-a4fb-41d9-a0d0-321bd6790c91.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-14T10:00:00+01:00",
       "modified": "2026-12-14T10:00:00+01:00"
-    },
-    {
-      "title": "Furioser Heim-Abschluss: So habt ihr die FC-Profis gegen Leipzig bewertet",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-die-fan-noten-beim-4-1-gegen-rb-leipzig-1439570",
-      "description": "Nach dem 4:1-Erfolg des 1. FC Köln gegen RB Leipzig haben wir die Fans nach ihren Noten für die FC-Profis gefragt. Hier ist das Ergebnis.",
-      "image": "https://static.express.de/__images/2026/12/14/3c60412e-91ce-4bc7-a45a-49d484099e08.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-14T09:57:22+01:00",
-      "modified": "2026-12-14T09:57:22+01:00"
     }
   ]
 }
