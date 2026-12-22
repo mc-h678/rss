@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-22T19:45:37.689362+00:00",
+  "updated": "2026-12-22T20:39:23.244545+00:00",
   "items": [
+    {
+      "title": "„Musste mich von FC-Fans beschimpfen lassen“: Kult-Moderator versteht die Welt nicht mehr",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-arnd-zeigler-versteht-die-welt-nicht-mehr-1446543",
+      "description": "Arnd Zeigler kritisiert die Stimmung gegen FC-Trainer René Wagner. Er berichtet von Anfeindungen durch Fans nach einer Verteidigung des Trainers.",
+      "image": "https://static.express.de/__images/2026/12/22/2ba77bf3-225a-4f11-ba99-ec9c893c74c2.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-22T21:15:00+01:00",
+      "modified": "2026-12-22T21:15:00+01:00"
+    },
     {
       "title": "„Den will ich morgen haben“: Premier-League-Urgestein baggert an Moore",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/premier-league-legende-baggert-an-mikey-moore-1446713",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/14/b77f9da2-4c80-4c52-86bf-984f1f6085d1.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-14T11:11:17+01:00",
       "modified": "2026-12-14T11:11:17+01:00"
-    },
-    {
-      "title": "FC-Gala gegen Leipzig begeistert: „Der 1. FC Köln ist die beste Mannschaft der Welt“",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/fc-podcast-der-1-fc-koeln-ist-die-beste-mannschaft-der-welt-1439574",
-      "description": "Nach dem 4:1-Sieg gegen Leipzig zeigt sich der 1. FC Köln im Rhein-Energie-Stadion in starker Form und begeistert mit spielerischen Kombinationen.",
-      "image": "https://static.express.de/__images/2026/12/14/7a61ed7d-126d-4051-90f7-42f078631381.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-14T11:08:19+01:00",
-      "modified": "2026-12-14T11:08:19+01:00"
     }
   ]
 }
