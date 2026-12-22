@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-22T05:44:47.069019+00:00",
+  "updated": "2026-12-22T06:55:23.246225+00:00",
   "items": [
+    {
+      "title": "Stadionpläne im Kölner Norden: FC weist Überlegungen zu Ford-Gelände zurück",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-kein-stadionbau-auf-ford-gelaende-in-niehl-1446018",
+      "description": "Der 1. FC Köln weist Überlegungen zurück, auf dem Ford-Gelände in Niehl ein neues Stadion zu bauen. Der Verein betont seine Solidarität mit den Beschäftigten.",
+      "image": "https://static.express.de/__images/2026/12/21/dfc7e453-bce8-4094-b2a3-501c7c179a39.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-22T07:00:00+01:00",
+      "modified": "2026-12-22T07:00:00+01:00"
+    },
     {
       "title": "Im TV nicht zu sehen: Cooler FC-Trainer und hässlichster Baum der Saison",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-randnotizen-zum-2-2-remis-in-mainz-1-1444433",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/13/56a1e83b-fc80-4eac-a512-a4e91a2253b9.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-13T20:20:32+01:00",
       "modified": "2026-12-13T20:20:32+01:00"
-    },
-    {
-      "title": "„Hier, um etwas zu bewegen“: FC-Youngster feiert Wagner-Premiere",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-youngster-yacobi-feiert-bundesliga-debuet-1439128",
-      "description": "Beim 4:1-Sieg des 1. FC Köln gegen RB Leipzig feierte Youngster Nilas Yacobi sein Profidebüt. Der Angreifer überzeugte zuvor in der Regionalliga.",
-      "image": "https://static.express.de/__images/2026/12/13/661a088e-10eb-44ae-b119-81c00db68f84.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-13T17:58:00+01:00",
-      "modified": "2026-12-13T17:58:00+01:00"
     }
   ]
 }
