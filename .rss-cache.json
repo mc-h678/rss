@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-22T15:43:19.594477+00:00",
+  "updated": "2026-12-22T16:44:43.473331+00:00",
   "items": [
+    {
+      "title": "„Den will ich morgen haben“: Premier-League-Urgestein baggert an Moore",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/premier-league-legende-baggert-an-mikey-moore-1446713",
+      "description": "Wales-Nationaltrainer Craig Bellamy möchte Mikey Moore vom 1. FC Köln für sein Team gewinnen. Der Youngster hofft jedoch auf eine Berufung Englands",
+      "image": "https://static.express.de/__images/2026/12/22/fb91cf96-01dd-4d73-9942-7d48bf2f78a6.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-22T17:01:00+01:00",
+      "modified": "2026-12-22T17:01:00+01:00"
+    },
     {
       "title": "Neuer Vertrag zu Weihnachten: Julia Schiffarth bleibt dem 1. FC Köln treu",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-julia-schiffarth-verlaengert-vertrag-bis-2028-1446731",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/14/7a61ed7d-126d-4051-90f7-42f078631381.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-14T11:08:19+01:00",
       "modified": "2026-12-14T11:08:19+01:00"
-    },
-    {
-      "title": "„Ich bin ganz ehrlich“: Letzte Chance, den Fluch zu brechen",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-ein-jahr-ohne-auswaertssieg-letzte-chance-mainz-1439362",
-      "description": "Der 1. FC Köln wartet seit über 14 Monaten auf einen Auswärtssieg. 19 Spiele, kein Dreier. Nach dem 4:1 gegen Leipzig keimt Hoffnung – doch kann der FC sie in Mainz auch auswärts beweisen?",
-      "image": "https://static.express.de/__images/2026/02/20/2d14873b-a4fb-41d9-a0d0-321bd6790c91.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-14T10:00:00+01:00",
-      "modified": "2026-12-14T10:00:00+01:00"
     }
   ]
 }
