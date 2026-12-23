@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-23T14:48:22.521343+00:00",
+  "updated": "2026-12-23T15:43:35.326665+00:00",
   "items": [
+    {
+      "title": "Kein einziger Einsatz: FC-Leihspieler außen vor – Vereine ziehen Konsequenzen",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-leihe-von-elias-bakatukanda-vorzeitig-abgebrochen-1447571",
+      "description": "Nach der gescheiterten Leihe zum VfL Osnabrück kehrt Elias Bakatukanda zum 1. FC Köln zurück. Nun soll eine neue Lösung für den Verteidiger folgen.",
+      "image": "https://static.express.de/__images/2026/12/23/07f575ec-ffb9-4ed0-a546-dc8ec5f4f5ea.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-23T16:22:39+01:00",
+      "modified": "2026-12-23T16:22:39+01:00"
+    },
     {
       "title": "Kein einziger Einsatz: FC-Leispieler außen vor – Vereine ziehen Konsequenzen",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-leihe-von-elias-bakatukanda-vorzeitig-beendet-1447571",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/14/247f306e-c8f0-4023-9e1d-7e5fe138a11b.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-14T19:14:12+01:00",
       "modified": "2026-12-14T19:14:12+01:00"
-    },
-    {
-      "title": "Ex-Trainer feiert „Hochgeschwindigkeitszug“: FC-Trio begeistert alle Experten",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/fc-trio-begeistert-alle-experten-ex-trainer-lobt-drei-raketen-1440024",
-      "description": "Nach dem Sieg gegen Leipzig lobt Ewald Lienen die Kölner Offensive. Er bezeichnet das Trio als Hochgeschwindigkeitszug und hofft auf Stabilität.",
-      "image": "https://static.express.de/__images/2026/12/14/db97e314-e956-46ff-beed-f2c59292fa53.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-14T17:31:21+01:00",
-      "modified": "2026-12-14T17:31:21+01:00"
     }
   ]
 }
