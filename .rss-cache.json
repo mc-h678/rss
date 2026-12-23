@@ -1,6 +1,6 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-23T08:55:38.113721+00:00",
+  "updated": "2026-12-23T09:47:57.655157+00:00",
   "items": [
     {
       "title": "BVB-Boss blickt auf Poker um El Mala zurück: „Wenn man sieht, wie er sich präsentiert“",
@@ -9,6 +9,14 @@
       "image": "https://static.express.de/__images/2026/12/23/a5e1ff15-72ef-4bd3-b431-6e4cf99c6c62.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-23T09:12:51+01:00",
       "modified": "2026-12-23T09:12:51+01:00"
+    },
+    {
+      "title": "FC-Transferpläne: Stürmer soll kommen – aber nicht um jeden Preis",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-stuermersuche-nach-ausfaellen-im-winter-1446566",
+      "description": "Der FC steht erneut ohne echte Neun dar. Ein Nationalspieler wird am Geißbockheim gehandelt.",
+      "image": "https://static.express.de/__images/2026/12/22/5bb0dc9d-9fc0-43cf-a09b-5b1ea064ef59.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-23T07:00:00+01:00",
+      "modified": "2026-12-23T07:00:00+01:00"
     },
     {
       "title": "Staatsanwaltschaft stellt Verfahren ein: Potocnik-Krimi endet ohne jede Anklage",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/03/22/173acda5-0fce-4e1a-ae31-6ae7124a5bbb.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-14T15:09:59+01:00",
       "modified": "2026-12-14T15:09:59+01:00"
-    },
-    {
-      "title": "Was nicht im TV zu sehen war: Hennes feiert Comeback, Leipzig-Fans bleiben daheim",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/fc-gala-gegen-leipzig-was-im-tv-nicht-zu-sehen-war-2-1438826",
-      "description": "Beim 4:1 des 1. FC Köln gegen RB Leipzig passierte abseits der Kameras einiges. Die Verletzten standen Spalier, der Gästeblock blieb leer und Hennes IX. war zurück.",
-      "image": "https://static.express.de/__images/2026/12/12/541ce58a-71fe-4d6e-9c25-4626488c3231.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-14T15:00:00+01:00",
-      "modified": "2026-12-14T15:00:00+01:00"
     }
   ]
 }
