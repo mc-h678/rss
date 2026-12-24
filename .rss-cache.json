@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-24T05:46:09.689179+00:00",
+  "updated": "2026-12-24T06:55:35.950512+00:00",
   "items": [
+    {
+      "title": "Hennes und sein Betreuer: „Der Neunte weiß, dass er eine Respektsperson ist“",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/hennes-ix-geissock-betreuer-ingo-reipka-packt-aus-1447325",
+      "description": "Mit dem ungestümen Hennes IX. ist selbst das Einlaufen ein Abenteuer für den erfahrenen Geißbock-Betreuer Ingo Reipka.",
+      "image": "https://static.express.de/__images/2026/12/23/a5c1b194-9ef3-47c6-be82-a473f18bc4f0.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-24T07:02:00+01:00",
+      "modified": "2026-12-24T07:02:00+01:00"
+    },
     {
       "title": "Nach Topleistungen des Keepers: So steht es um Zielers FC-Zukunft",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-so-steht-es-um-die-zukunft-von-zieler-1447259",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/12/541ce58a-71fe-4d6e-9c25-4626488c3231.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-14T21:36:19+01:00",
       "modified": "2026-12-14T21:36:19+01:00"
-    },
-    {
-      "title": "Traum-Solo und Rot-Ärger: FC gibt Dreier in Leverkusen noch aus der Hand",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-1-1-gegen-bayer-leverkusen-im-derby-der-frauen-1440182",
-      "description": "Die FC-Frauen haben im rheinischen Duell gegen Leverkusen einen Punkt geholt. Nach einer Führung durch Andrade glich der Gegner spät zum 1:1 aus.",
-      "image": "https://static.express.de/__images/2026/12/14/07f61559-7061-4b9b-8d3a-76c704913769.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-14T20:35:00+01:00",
-      "modified": "2026-12-14T20:35:00+01:00"
     }
   ]
 }
