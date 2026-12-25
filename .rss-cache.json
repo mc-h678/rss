@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-25T08:06:49.755996+00:00",
+  "updated": "2026-12-25T09:15:24.951885+00:00",
   "items": [
+    {
+      "title": "Terodde, Kainz und Co.: Das waren die teuersten Wintertransfers des FC",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-die-teuersten-wintertransfers-der-geschichte-1442632",
+      "description": "Vor der Öffnung des Winter-Transferfensters blickt EXPRESS.de auf die kostspieligsten Verpflichtungen in der Geschichte des 1. FC Köln zurück.",
+      "image": "https://static.express.de/__images/2026/12/17/03cf303b-db9b-4e37-b27e-46256382b582.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-25T10:03:00+01:00",
+      "modified": "2026-12-25T10:03:00+01:00"
+    },
     {
       "title": "Staatsanwaltschaft stellt Verfahren ein: Potocnik-Krimi endet ohne jede Anklage",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-verfahren-um-potocnik-transfer-eingestellt-1-1446828",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/15/a7dc9ff6-8fa5-42d6-977c-d406c7f5139e.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-15T17:21:02+01:00",
       "modified": "2026-12-15T17:21:02+01:00"
-    },
-    {
-      "title": "Letzte Trainingswoche 2026: FC startet mit Sorgen um Verteidiger",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/letzte-trainingswoche-2026-fc-startet-mit-sorgen-um-verteidiger-1440785",
-      "description": "Der 1. FC Köln bereitet sich auf das Spiel in Mainz vor. Dabei gibt es Personalsorgen um Luka Lochoshvili, während andere Profis weiter fehlen.",
-      "image": "https://static.express.de/__images/2026/12/15/4b32ca9d-7bdd-429f-96ba-3292f64291fc.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-15T14:19:35+01:00",
-      "modified": "2026-12-15T14:19:35+01:00"
     }
   ]
 }
