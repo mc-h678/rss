@@ -1,6 +1,6 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-25T09:15:24.951885+00:00",
+  "updated": "2026-12-25T10:16:13.876400+00:00",
   "items": [
     {
       "title": "Terodde, Kainz und Co.: Das waren die teuersten Wintertransfers des FC",
@@ -9,6 +9,14 @@
       "image": "https://static.express.de/__images/2026/12/17/03cf303b-db9b-4e37-b27e-46256382b582.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-25T10:03:00+01:00",
       "modified": "2026-12-25T10:03:00+01:00"
+    },
+    {
+      "title": "FC-Winter-Zeugnis: Diese Noten verdiente sich die Kölner Defensive",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-das-grosse-halbjahreszeugnis-der-defensive-1446413",
+      "description": "Der 1. FC Köln zieht Bilanz: Unsere Redaktion bewertet die Leistungen der Defensivspieler in der Hinrunde und verteilt die Noten für das Team.",
+      "image": "https://static.express.de/__images/2026/12/13/04bca740-e81b-4e0e-8423-d934a913bb30.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-25T09:09:00+01:00",
+      "modified": "2026-12-25T09:09:00+01:00"
     },
     {
       "title": "Staatsanwaltschaft stellt Verfahren ein: Potocnik-Krimi endet ohne jede Anklage",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/15/884aed8c-4c68-44e1-b893-28e66b5d9cae.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-15T18:00:00+01:00",
       "modified": "2026-12-15T18:00:00+01:00"
-    },
-    {
-      "title": "Nach 4:1-Gala: Reif erneuert Kritik an FC-Fans: „Schwachsinn, was da passiert“",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/reif-erneuert-kritik-an-fc-fans-schwachsinn-was-da-passiert-1440831",
-      "description": "Marcel Reif kritisiert erneut den Umgang der FC-Fans mit Trainer René Wagner. Er bezeichnet die wechselhaften Reaktionen als nicht akzeptabel.",
-      "image": "https://static.express.de/__images/2026/12/15/a7dc9ff6-8fa5-42d6-977c-d406c7f5139e.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-15T17:21:02+01:00",
-      "modified": "2026-12-15T17:21:02+01:00"
     }
   ]
 }
