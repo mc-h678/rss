@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-25T11:12:37.941477+00:00",
+  "updated": "2026-12-25T12:06:54.471509+00:00",
   "items": [
+    {
+      "title": "Winter-Zeugnis für Defensive: FC-Noten: Ein Profi schrammt an der Fünf vorbei",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/fc-noten-zur-winterpause-defensiv-akteur-schrammt-an-fuenf-vorbei-1446413",
+      "description": "Nach der Hinrunde zieht der 1. FC Köln Bilanz. Unsere Redaktion bewertet die Leistungen der Defensive und verteilt Noten für die erste Saisonhälfte.",
+      "image": "https://static.express.de/__images/2026/12/25/88fc8cad-d722-423e-a22b-b1deae1f3015.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-25T12:29:57+01:00",
+      "modified": "2026-12-25T12:29:57+01:00"
+    },
     {
       "title": "Terodde, Kainz und Co.: Das waren die teuersten Wintertransfers des FC",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-die-teuersten-wintertransfers-der-geschichte-1442632",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/03/23/f6b58e8d-4ca4-4dbb-9c9a-f2ecbff111b4.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-16T06:56:00+01:00",
       "modified": "2026-12-16T06:56:00+01:00"
-    },
-    {
-      "title": "Teure Prozesse: Wie der 1. FC Köln vor Gericht immer wieder unterliegt",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-teure-niederlagen-und-prozesse-vor-gericht-1440625",
-      "description": "Der 1. FC Köln sieht sich immer wieder mit juristischen Auseinandersetzungen konfrontiert, die den Verein häufig teuer zu stehen kommen.",
-      "image": "https://static.express.de/__images/2026/12/15/884aed8c-4c68-44e1-b893-28e66b5d9cae.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-15T18:00:00+01:00",
-      "modified": "2026-12-15T18:00:00+01:00"
     }
   ]
 }
