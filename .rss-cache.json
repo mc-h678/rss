@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-26T12:47:56.490041+00:00",
+  "updated": "2026-12-26T13:41:27.401486+00:00",
   "items": [
+    {
+      "title": "FC-Profi auf Platz drei: Mikey Moore hängt Bayern-Star Olise ab",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-mikey-moore-glaenzt-in-dribbling-statistik-1448623",
+      "description": "Mit 28 erfolgreichen Dribblings liegt der 19-Jährige auf Rang drei der Liga-Wertung. Eine andere Statistik zeigt, wie wichtig er für den FC ist.",
+      "image": "https://static.express.de/__images/2026/12/26/09eb965d-d9f1-476e-9e76-6de397b1a63e.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-26T14:01:00+01:00",
+      "modified": "2026-12-26T14:01:00+01:00"
+    },
     {
       "title": "El Schneida oder El Tischla? WWM-Kandidatin verzweifelt an FC-Frage",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/wer-wird-millionaer-kandidatin-verzweifelt-an-frage-zu-el-mala-1448553",
@@ -25,6 +33,14 @@
       "image": "https://static.express.de/__images/2026/12/23/b70a17e6-38e2-4faf-b9fc-b4da2be13390.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-26T10:00:00+01:00",
       "modified": "2026-12-26T10:00:00+01:00"
+    },
+    {
+      "title": "Kölner U21 in der Regionalliga: FC-Trainer zieht Bilanz – „spielen im Grunde mit einer U20“",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/u21-des-1-fc-koeln-so-faellt-die-zwischenbilanz-des-trainers-aus-1448539",
+      "description": "Die U21 des 1. FC Köln spielt in der Regionalliga West bislang eine durchwachsene Saison. Trainer Hartmann misst den Erfolg vor allem daran, wie viele Spieler den Sprung schaffen.",
+      "image": "https://static.express.de/__images/2026/12/26/39c54135-7778-43a0-a205-870f3976d4c7.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-26T09:39:59+01:00",
+      "modified": "2026-12-26T09:39:59+01:00"
     },
     {
       "title": "Gerücht um Nationalkeeper: Kölns Torwart-Plan für kommende Saison",
@@ -625,22 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/16/1b574346-0d09-4a06-956e-b67226fc52fa.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-16T14:57:47+01:00",
       "modified": "2026-12-16T14:57:47+01:00"
-    },
-    {
-      "title": "Vor Jahresabschluss: El Mala spricht über Zukunft und fühlt sich „erwischt“",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-said-el-mala-spricht-ueber-seine-zukunft-1441715",
-      "description": "Said El Mala spricht über sein erfolgreiches Jahr beim 1. FC Köln. Ob der Angreifer über den Sommer hinaus bleibt, lässt er noch offen.",
-      "image": "https://static.express.de/__images/2026/12/16/749dd252-406a-4e7d-8dd9-a984530dac11.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-16T14:35:55+01:00",
-      "modified": "2026-12-16T14:35:55+01:00"
-    },
-    {
-      "title": "Köln-Talent unterschreibt Profivertrag: FC sticht italienische Topklubs aus",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-emanuele-esposito-unterschreibt-profivertrag-1441650",
-      "description": "Der 1. FC Köln bindet das Talent Emanuele Esposito langfristig. Der 17-Jährige entschied sich trotz Angeboten internationaler Klubs für den FC",
-      "image": "https://static.express.de/__images/2026/12/16/6f93a3eb-269e-4921-8741-8ade9a0a8e2e.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-16T13:38:42+01:00",
-      "modified": "2026-12-16T13:38:42+01:00"
     }
   ]
 }
