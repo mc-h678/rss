@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-27T20:29:25.319652+00:00",
+  "updated": "2026-12-27T21:07:23.417276+00:00",
   "items": [
+    {
+      "title": "Winterzeugnis der FC-Offensive: Kölner Trio wirbelt – ein Profi kassiert Note fünf",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-winter-noten-fuer-offensive-zwei-zweien-eine-eins-1448618",
+      "description": "Im zweiten Teil des Winterzeugnisses bewerten wir die FC‑Offensive. Drei Profis stechen hervor, drei fallen ab.",
+      "image": "https://static.express.de/__images/2026/12/26/3a136eff-8d1b-4ca2-800e-921174ec55cf.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-27T22:00:00+01:00",
+      "modified": "2026-12-27T22:00:00+01:00"
+    },
     {
       "title": "Gerücht um Winter-Wechsel: Auslands-Interesse an verdrängtem FC-Profi",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/winter-wechsel-auslands-interesse-an-verdraengtem-fc-profi-1448992",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/17/20ceb794-e135-479c-ac26-c3748907f369.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-17T20:20:17+01:00",
       "modified": "2026-12-17T20:20:17+01:00"
-    },
-    {
-      "title": "Rückblick auf turbulentes Jahr: Wagner verrät: Nach diesem Spiel war der Druck am größten",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-wagner-blickt-auf-turbulentes-jahr-zurueck-1442773",
-      "description": "René Wagner blickt auf ein turbulentes Jahr beim 1. FC Köln zurück und verrät, wann der Druck auf ihn als Cheftrainer am größten war.",
-      "image": "https://static.express.de/__images/2026/12/06/39899c52-59ae-44d1-8dcb-2acf38c2bcd5.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-17T18:00:00+01:00",
-      "modified": "2026-12-17T18:00:00+01:00"
     }
   ]
 }
