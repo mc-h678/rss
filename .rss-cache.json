@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-28T09:54:36.552229+00:00",
+  "updated": "2026-12-28T10:49:24.992465+00:00",
   "items": [
+    {
+      "title": "Schleudersitz-Gefahr: Früherer FC-Trainer-Kandidat übernimmt Krisen-Klub",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-frueherer-trainer-kandidat-uebernimmt-krisen-klub-1449491",
+      "description": "Der frühere FC-Profi Christian Eichner übernimmt den kriselnden FC Basel. Beim Schweizer Traditionsklub tritt er eine heikle Mission an.",
+      "image": "https://static.express.de/__images/2026/05/01/1f56acbb-a7a1-4c59-9356-f1d9a5edcf0b.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-28T11:30:43+01:00",
+      "modified": "2026-12-28T11:30:43+01:00"
+    },
     {
       "title": "Bekenntnis schon beim Wählton: Bei Anruf Hymne",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-vereinshymne-als-freizeichenton-fuers-handy-1449401",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/18/6c2ef85c-e6e4-4862-8ef4-b4c27fbcf2c5.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-18T10:41:18+01:00",
       "modified": "2026-12-18T10:41:18+01:00"
-    },
-    {
-      "title": "FC-Spielplan: Vier Spieltage terminiert – Derby-Termin steht fest",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/fc-spielplan-termin-fuer-derby-in-gladbach-steht-1316260",
-      "description": "Der 1. FC Köln greift in der Saison 2026/27 erneut in der Bundesliga und im DFB-Pokal an. Hier gibt es alle Spiele des FC im Überblick.",
-      "image": "https://static.express.de/__images/2026/11/05/c9c70c91-8a40-4765-b7a0-13757352d198.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-18T10:09:17+01:00",
-      "modified": "2026-12-18T10:09:17+01:00"
     }
   ]
 }
