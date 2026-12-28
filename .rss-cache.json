@@ -1,7 +1,23 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-28T16:47:06.111971+00:00",
+  "updated": "2026-12-28T17:42:49.055221+00:00",
   "items": [
+    {
+      "title": "Kölner Stürmersuche: Kommt Leeds-Reservist Nmecha zum FC?",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-leihe-von-lukas-nmecha-im-gespraech-1449683",
+      "description": "Der 1. FC Köln sucht einen Mittelstürmer, aber das Geld ist knapp. Jetzt rückt ein Stürmer in den Blick, der an Weihnachten allein vor dem Tor scheiterte.",
+      "image": "https://static.express.de/__images/2026/12/28/2a041d43-30fd-421e-8119-0ea9de7ec482.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-28T18:00:00+01:00",
+      "modified": "2026-12-28T18:00:00+01:00"
+    },
+    {
+      "title": "Zukunft in Polen? FC einigt sich auch mit Kwasniok-Assistent",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/fc-einigt-sich-auch-mit-kwasniok-assistent-zukunft-in-polen-1449797",
+      "description": "Der 1. FC Köln hat sich mit dem ehemaligen Co-Trainer Frank Kaspari auf einen Vergleich geeinigt und beendet damit den juristischen Streit.",
+      "image": "https://static.express.de/__images/2026/12/28/d98c4f10-41d9-401f-bbec-f3707d6bd7bf.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-28T17:58:00+01:00",
+      "modified": "2026-12-28T17:58:00+01:00"
+    },
     {
       "title": "Wie lange noch in Köln?: Simpson-Pusey beim FC zwischen Genie und Wagnis",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/simpson-pusey-als-riskanter-abwehrchef-noch-lange-beim-fc-1448638",
@@ -625,22 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/18/64187de3-8e6d-4fc4-a35c-f9055699cc21.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-18T15:34:29+01:00",
       "modified": "2026-12-18T15:34:29+01:00"
-    },
-    {
-      "title": "Reporter landete im Pool: Toni Schumacher berichtet von witziger Interview-Panne",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/reporter-im-pool-toni-schumacher-berichtet-von-interview-panne-1443620",
-      "description": "Die FC-Legende Toni Schumacher gewährt Einblicke in seinen Alltag im Kölner Süden, der von Gartenarbeit, Ehrenämtern und familiären Ritualen geprägt ist.",
-      "image": "https://static.express.de/__images/2026/12/18/2a87a540-fe9d-4012-88e6-706792051d0e.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-18T14:21:19+01:00",
-      "modified": "2026-12-18T14:21:19+01:00"
-    },
-    {
-      "title": "Bei Moore-Abgang: FC mit Interesse an Griechen-Star",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-mit-interesse-an-griechen-star-1443388",
-      "description": "Der 1. FC Köln bereitet sich auf einen möglichen Abschied von Mikey Moore vor und zeigt Interesse an dem griechischen Nationalspieler Christos Zafeiris.",
-      "image": "https://static.express.de/__images/2026/12/18/3d60cd20-c981-4242-a2de-10383b31d891.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-18T11:47:32+01:00",
-      "modified": "2026-12-18T11:47:32+01:00"
     }
   ]
 }
