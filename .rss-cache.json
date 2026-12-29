@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-29T05:28:27.964169+00:00",
+  "updated": "2026-12-29T06:52:42.123425+00:00",
   "items": [
+    {
+      "title": "Neben einem Neuner: Plan ging nicht auf: Dieser Spielertyp fehlt dem FC",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/transfer-plan-ging-nicht-auf-dieser-spielertyp-fehlt-dem-fc-1449627",
+      "description": "Der 1. FC Köln sucht nach einem neuen Torjäger und einem Taktgeber für das Mittelfeld, um die spielerische Qualität im Winter gezielt zu erhöhen",
+      "image": "https://static.express.de/__images/2026/12/28/1c254e17-b551-4746-a3db-2fe6ece11e0d.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-29T06:52:00+01:00",
+      "modified": "2026-12-29T06:52:00+01:00"
+    },
     {
       "title": "Kölner Stürmersuche: Kommt Leeds-Reservist Nmecha zum FC?",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-leihe-von-lukas-nmecha-im-gespraech-1449683",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/18/10bf464f-fd60-4f06-9ecb-63a6fdaf691d.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-18T15:35:59+01:00",
       "modified": "2026-12-18T15:35:59+01:00"
-    },
-    {
-      "title": "Bundesligist macht das Rennen: FC verliert Kampf um Top-Talent für den Sturm",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-verliert-tauziehen-um-sturm-talent-gegen-den-bvb-1443709",
-      "description": "Der 1. FC Köln hat im Werben um das Sturm-Talent Tomas Hasler das Nachsehen. Der 15-Jährige wechselt stattdessen wohl zu Borussia Dortmund.",
-      "image": "https://static.express.de/__images/2026/12/18/64187de3-8e6d-4fc4-a35c-f9055699cc21.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-18T15:34:29+01:00",
-      "modified": "2026-12-18T15:34:29+01:00"
     }
   ]
 }
