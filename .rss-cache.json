@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-29T16:44:23.160921+00:00",
+  "updated": "2026-12-29T17:40:44.557826+00:00",
   "items": [
+    {
+      "title": "Neuer Stürmer: Nach FC-Gerüchten: U21-Nationalspieler vor Wechsel in 2. Liga",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-sturm-kandidat-vor-wechsel-in-die-2-liga-1450532",
+      "description": "Der 1. FC Köln sucht nach Verletzungen einen neuen Stürmer. Max Moerstedt steht für einen Wechsel jedoch nicht zur Verfügung.",
+      "image": "https://static.express.de/__images/2026/12/29/5e939ae0-e94f-4f32-9ac1-7dc4eba7c58a.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-29T17:57:00+01:00",
+      "modified": "2026-12-29T17:57:00+01:00"
+    },
     {
       "title": "Klub verspricht sich 80 Millionen: FC-Kandidat soll Rekord-Transfer werden",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-verpasste-mamadou-sangar-rekord-transfer-winkt-1450306",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/09/20/84ab7269-abed-4e30-8513-56f6f12bb98a.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-19T10:02:37+01:00",
       "modified": "2026-12-19T10:02:37+01:00"
-    },
-    {
-      "title": "Zu Besuch bei FC-Legende: Toni Schumacher ganz privat: Worum ihn seine Frau beneidet",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/toni-schumacher-privat-1-fc-koeln-alltag-und-ehrenamt-1443802",
-      "description": "Torwart-Legende Toni Schumacher führt heute ein diszipliniertes Leben im Kölner Süden, engagiert sich intensiv für soziale Projekte und fiebert weiterhin mit dem 1. FC Köln.",
-      "image": "https://static.express.de/__images/2026/12/18/5ab3c772-bd2a-4fb6-850d-ecad0a0ecbc0.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-18T18:00:00+01:00",
-      "modified": "2026-12-18T18:00:00+01:00"
     }
   ]
 }
