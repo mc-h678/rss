@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-29T12:13:26.016185+00:00",
+  "updated": "2026-12-29T13:35:13.235815+00:00",
   "items": [
+    {
+      "title": "Klub verspricht sich 80 Millionen: FC-Kandidat soll Rekord-Transfer werden",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-verpasste-mamadou-sangar-rekord-transfer-winkt-1450306",
+      "description": "Der 1. FC Köln wollte Mamadou Sangaré verpflichten, doch der Transfer scheiterte. Inzwischen plant Brentford mit dem Mittelfeldspieler Rekord-Einnahmen.",
+      "image": "https://static.express.de/__images/2026/12/29/bdbe8c23-25f6-4e11-998d-6b78a2bc5a73.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-29T14:01:46+01:00",
+      "modified": "2026-12-29T14:01:46+01:00"
+    },
     {
       "title": "FC-Profi Sebastian Sebulonsen: Auszeichnung in Norwegen: Kehrt Kölner in Nationalelf zurück?",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-ehre-fuer-sebulonsen-winkt-die-nationalelf-1448970",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/18/5ab3c772-bd2a-4fb6-850d-ecad0a0ecbc0.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-18T18:00:00+01:00",
       "modified": "2026-12-18T18:00:00+01:00"
-    },
-    {
-      "title": "„Zentraler Spieler bei uns“: Mainz muss gegen den FC ohne Mittelfeld-Ass ran",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/mainz-gegen-den-1-fc-koeln-ohne-mittelfeld-ass-1443748",
-      "description": "Vor dem Duell gegen den 1. FC Köln muss Mainz 05 auf Kaishu Sano verzichten. Coach Urs Fischer prüft nun eine mögliche Systemänderung.",
-      "image": "https://static.express.de/__images/2026/12/18/63094651-7749-407a-b0c2-3fa988f70b06.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-18T16:15:10+01:00",
-      "modified": "2026-12-18T16:15:10+01:00"
     }
   ]
 }
