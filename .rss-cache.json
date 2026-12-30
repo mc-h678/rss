@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-30T08:05:21.530725+00:00",
+  "updated": "2026-12-30T09:17:33.483934+00:00",
   "items": [
+    {
+      "title": "Debüt mit 16: FC schielt auf schwedisches Flügel-Talent",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-mit-interesse-an-schwedischem-offensivtalent-1450989",
+      "description": "Der 1. FC Köln zeigt Interesse am schwedischen Talent Marlon Ebietomere. Ein Transfer scheint jedoch vorerst unwahrscheinlich zu sein.",
+      "image": "https://static.express.de/__images/2026/12/30/44cc493f-505c-4481-8a1b-0a97449398b2.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-30T09:58:42+01:00",
+      "modified": "2026-12-30T09:58:42+01:00"
+    },
     {
       "title": "Irre Summe: FC rangiert auf Platz drei in der Strafen-Tabelle",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/irre-summe-fc-rangiert-auf-platz-drei-in-der-strafen-tabelle-1450420",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/19/0433dc52-097b-42a8-8e8a-91ac481fb5a4.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-19T13:42:44+01:00",
       "modified": "2026-12-19T13:42:44+01:00"
-    },
-    {
-      "title": "„Nicht die beste Lösung“: Tottenham-Coach spricht über Moore-Zukunft",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-tottenham-trainer-aeussert-sich-zu-mikey-moore-1444227",
-      "description": "Nach starken Leistungen beim 1. FC Köln äußert sich Tottenham-Trainer Roberto De Zerbi zur Zukunft von Mikey Moore und einer möglichen Rückkehr",
-      "image": "https://static.express.de/__images/2026/12/19/55699b80-17d4-44c2-8615-13ed9dddaaa7.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-19T12:10:11+01:00",
-      "modified": "2026-12-19T12:10:11+01:00"
     }
   ]
 }
