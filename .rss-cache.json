@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-30T05:49:18.620122+00:00",
+  "updated": "2026-12-30T06:57:26.058799+00:00",
   "items": [
+    {
+      "title": "Irre Summe: FC rangiert auf Platz drei in der Strafen-Tabelle",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/irre-summe-fc-rangiert-auf-platz-drei-in-der-strafen-tabelle-1450420",
+      "description": "Der 1. FC Köln muss für das Jahr 2026 Strafzahlungen in Höhe von fast 800.000 Euro an den DFB leisten, vor allem wegen Fan-Vergehen bei Pyro-Shows.",
+      "image": "https://static.express.de/__images/2026/03/25/b4196083-90e0-459a-9a27-9eb65a5f249c.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-30T07:09:00+01:00",
+      "modified": "2026-12-30T07:09:00+01:00"
+    },
     {
       "title": "Neuer Stürmer: Nach FC-Gerüchten: U21-Nationalspieler vor Wechsel in 2. Liga",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-sturm-kandidat-vor-wechsel-in-die-2-liga-1450532",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/19/55699b80-17d4-44c2-8615-13ed9dddaaa7.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-19T12:10:11+01:00",
       "modified": "2026-12-19T12:10:11+01:00"
-    },
-    {
-      "title": "Wiedersehen mit Eric Martel: „Nicht jeder war happy“ über Wechsel vom FC nach Mainz",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-eric-martel-ueber-abschied-und-wechsel-nach-mainz-1444201",
-      "description": "Vor dem Wiedersehen mit dem FC spricht Eric Martel über seinen Wechsel nach Mainz und erklärt, warum er die Kölner verlassen musste.",
-      "image": "https://static.express.de/__images/2026/09/20/84ab7269-abed-4e30-8513-56f6f12bb98a.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-19T10:02:37+01:00",
-      "modified": "2026-12-19T10:02:37+01:00"
     }
   ]
 }
