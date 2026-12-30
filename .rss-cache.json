@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-30T16:42:08.886107+00:00",
+  "updated": "2026-12-30T17:39:44.343444+00:00",
   "items": [
+    {
+      "title": "Jüngste Achse der Liga: Vier FC-Talente stehen für Kölns mutigen Weg",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-hat-die-juengste-achse-der-bundesliga-1448967",
+      "description": "Beim 1. FC Köln hat sich eine junge Achse als Stütze etabliert. Die Verantwortlichen setzen trotz Formschwankungen konsequent auf die Talente.",
+      "image": "https://static.express.de/__images/2026/12/27/7ce808ab-e0d5-4bd5-9d22-f314326a9a3e.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-30T18:01:00+01:00",
+      "modified": "2026-12-30T18:01:00+01:00"
+    },
     {
       "title": "FC-Kapitänin bleibt: Marina Hegering verlängert bis 2028",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-marina-hegering-verlaengert-vertrag-bis-2028-1451310",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/19/8f0120a1-95d5-45b8-bf75-2ffb86ac00da.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-19T17:25:54+01:00",
       "modified": "2026-12-19T17:25:54+01:00"
-    },
-    {
-      "title": "Liveticker: 1. FC Köln will bei Mainz 05 den ersten Auswärtssieg des Jahres",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/live-1-fc-koeln-bei-fsv-mainz-05-im-ticker-1444236",
-      "description": "Der 1. FC Köln tritt zum Jahresabschluss beim FSV Mainz 05 an. Die Mannschaft will dabei den ersten Auswärtssieg der laufenden Saison einfahren.",
-      "image": "https://static.express.de/__images/2026/12/19/78c72db6-9634-4ae2-b91c-0b257a1d054e.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-19T14:25:41+01:00",
-      "modified": "2026-12-19T14:25:41+01:00"
     }
   ]
 }
