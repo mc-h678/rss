@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-31T05:49:25.691290+00:00",
+  "updated": "2026-12-31T06:59:19.102913+00:00",
   "items": [
+    {
+      "title": "Sportpolitiker über Köln-Pläne: FC-Stadion: Südkurve mit Stehplätzen bis unters Dach?",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-suedkurve-bald-nur-noch-mit-stehplaetzen-1448026",
+      "description": "Der Sportausschussvorsitzende Oliver Seeck spricht über Stadionpläne des 1. FC Köln und mögliche Ausbauten für den Fußball in der Stadt",
+      "image": "https://static.express.de/__images/2026/06/07/ec1cc9fe-9d8d-4bef-993a-089a4fae831c.jpeg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-31T07:00:00+01:00",
+      "modified": "2026-12-31T07:00:00+01:00"
+    },
     {
       "title": "Jüngste Achse der Liga: Vier FC-Talente stehen für Kölns mutigen Weg",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-hat-die-juengste-achse-der-bundesliga-1448967",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/19/d722ea40-a166-4d9a-9cce-a311227e8cb6.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-19T17:26:28+01:00",
       "modified": "2026-12-19T17:26:28+01:00"
-    },
-    {
-      "title": "FC-Noten: Licht und Schatten bei Comeback in Mainz",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-spielt-2-2-in-mainz-noten-gegen-mainz-05-1444297",
-      "description": "Der 1. FC Köln holt zum Jahresabschluss ein 2:2-Unentschieden in Mainz. Hier erfahren Sie, wie die Profis von René Wagner in der Einzelkritik abschnitten",
-      "image": "https://static.express.de/__images/2026/12/19/8f0120a1-95d5-45b8-bf75-2ffb86ac00da.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-19T17:25:54+01:00",
-      "modified": "2026-12-19T17:25:54+01:00"
     }
   ]
 }
