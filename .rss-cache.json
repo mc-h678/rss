@@ -1,6 +1,6 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-31T08:11:35.903788+00:00",
+  "updated": "2026-12-31T09:18:16.404762+00:00",
   "items": [
     {
       "title": "Sportpolitiker über Köln-Pläne: FC-Stadion: Südkurve mit Stehplätzen bis unters Dach?",
@@ -41,6 +41,14 @@
       "image": "https://static.express.de/__images/2026/12/30/44cc493f-505c-4481-8a1b-0a97449398b2.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-30T09:58:42+01:00",
       "modified": "2026-12-30T09:58:42+01:00"
+    },
+    {
+      "title": "Nach FC-Aus: Köln-Flop schießt neuen Klub Richtung Aufstieg",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/fc-flop-schiesst-neuen-klub-richtung-aufstieg-1450221",
+      "description": "Beim 1. FC Köln blieb Felipe Chavez ohne Erfolg. Nun glänzt der Mittelfeldspieler beim 1. FC Magdeburg und führt den Klub Richtung Bundesliga.",
+      "image": "https://static.express.de/__images/2026/12/29/ba61809b-4936-40d3-b9bf-cef1553a1d7a.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-30T09:55:00+01:00",
+      "modified": "2026-12-30T09:55:00+01:00"
     },
     {
       "title": "Irre Summe: FC rangiert auf Platz drei in der Strafen-Tabelle",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/19/b18371cb-4e5b-493d-aae9-d004b76795d6.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-19T17:59:17+01:00",
       "modified": "2026-12-19T17:59:17+01:00"
-    },
-    {
-      "title": "Auswärtsfluch bleibt: FC kämpft sich nach Tiefschlaf-Start zurück",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-2-2-remis-beim-fsv-mainz-05-nach-0-2-rueckstand-1444312",
-      "description": "Der 1. FC Köln holt nach einem 0:2-Rückstand beim FSV Mainz 05 noch einen Punkt. Trotz des Unentschiedens bleibt der Auswärtsfluch der Kölner bestehen.",
-      "image": "https://static.express.de/__images/2026/12/19/d722ea40-a166-4d9a-9cce-a311227e8cb6.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-19T17:26:28+01:00",
-      "modified": "2026-12-19T17:26:28+01:00"
     }
   ]
 }
