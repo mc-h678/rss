@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2026-12-31T12:09:42.869807+00:00",
+  "updated": "2026-12-31T13:31:42.831177+00:00",
   "items": [
+    {
+      "title": "Jahresrückblick zum FC: „Köln wäre nicht Köln, wenn’s einfach wäre“",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-jahresrueckblick-auf-zwoelf-monate-bundesliga-1451253",
+      "description": "Ein fiktives Gesprächüber die sportlichen Höhen und Tiefen des 1. FC Köln, von Trainerwechseln bis hin zu neuen Hoffnungsträgern im Team",
+      "image": "https://static.express.de/__images/2026/12/30/b1a1f097-c268-4e91-9614-2ec79a812921.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2026-12-31T14:00:00+01:00",
+      "modified": "2026-12-31T14:00:00+01:00"
+    },
     {
       "title": "Sportpolitiker über Köln-Pläne: FC-Stadion: Südkurve mit Stehplätzen bis unters Dach?",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-suedkurve-bald-nur-noch-mit-stehplaetzen-1448026",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/19/d816be0f-5ad7-40b8-8396-b0a7f3257374.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-19T18:18:30+01:00",
       "modified": "2026-12-19T18:18:30+01:00"
-    },
-    {
-      "title": "Jetzt abstimmen!: Wie benotet ihr die FC-Profis für das 2:2 in Mainz?",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/fc-umfrage-wie-benotet-ihr-die-fc-profis-fuer-das-2-2-in-mainz-1444379",
-      "description": "Nach dem 2:2 des 1. FC Köln gegen Mainz 05 zum Jahresabschluss können Fans nun ihre Noten für die Leistung der FC-Profis abgeben.",
-      "image": "https://static.express.de/__images/2026/12/19/b18371cb-4e5b-493d-aae9-d004b76795d6.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-19T17:59:17+01:00",
-      "modified": "2026-12-19T17:59:17+01:00"
     }
   ]
 }
