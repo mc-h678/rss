@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2027-01-01T15:43:49.948360+00:00",
+  "updated": "2027-01-01T16:42:10.313239+00:00",
   "items": [
+    {
+      "title": "„Erster Winter-Neuzugang“: Poldi feiert Silvester mit Robbie Williams – was hinter dem Treffen steckt",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/lukas-podolski-trifft-robbie-williams-an-silvester-1452477",
+      "description": "Lukas Podolski hat den Jahreswechsel in Kattowitz mit Pop-Superstar Robbie Williams verbracht. Der Kölner Weltmeister erklärt, wie es dazu kam.",
+      "image": "https://static.express.de/__images/2027/01/01/4ff77d8b-bc6c-4850-aa6f-c6aaf128fe6c.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2027-01-01T17:37:10+01:00",
+      "modified": "2027-01-01T17:37:10+01:00"
+    },
     {
       "title": "FC startet ins Jahr 2027: Lazarett lichtet sich: Vier Rückkehrer für Wagner",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-aufatmen-bei-wagner-vier-wichtige-rueckkehrer-1452320",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/19/adf175b2-bf49-4f8a-bbd1-20886aebdf4b.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-20T07:00:00+01:00",
       "modified": "2026-12-20T07:00:00+01:00"
-    },
-    {
-      "title": "„Lassen Vorrunde anders aussehen“: Sky stellt Traum-Frage: Hamann benotet FC-Saison",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-dietmar-hamann-benotet-die-fc-vorrunde-1444395",
-      "description": "Nach dem Remis in Mainz zieht Dietmar Hamann eine Bilanz zur bisherigen Hinrunde des 1. FC Köln und vergibt eine Note.",
-      "image": "https://static.express.de/__images/2026/11/11/267f7eb8-a6c8-4d57-9cfd-a377fbcd1b7c.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-19T19:08:35+01:00",
-      "modified": "2026-12-19T19:08:35+01:00"
     }
   ]
 }
