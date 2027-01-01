@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2027-01-01T05:53:10.616960+00:00",
+  "updated": "2027-01-01T07:01:35.080995+00:00",
   "items": [
+    {
+      "title": "Zwischen Hoffnung und Fragezeichen: FC-Pause vorbei: Wie belastbar ist der Wagner-Kurs?",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-wie-belastbar-ist-der-wagner-kurs-1451304",
+      "description": "Der 1. FC Köln startet mit René Wagner in die Vorbereitung auf die restliche Hinrunde. Der Trainer setzt dabei weiter auf leise Kontinuität.",
+      "image": "https://static.express.de/__images/2026/12/30/53ebafc4-24e2-4285-a3c1-9e40a5ed614f.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2027-01-01T07:02:00+01:00",
+      "modified": "2027-01-01T07:02:00+01:00"
+    },
     {
       "title": "Jahresrückblick zum FC: „Köln wäre nicht Köln, wenn’s einfach wäre“",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-jahresrueckblick-auf-zwoelf-monate-bundesliga-1451253",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/17/20ceb794-e135-479c-ac26-c3748907f369.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-19T18:36:20+01:00",
       "modified": "2026-12-19T18:36:20+01:00"
-    },
-    {
-      "title": "„Schwer zu akzeptieren“: FC hadert mit „Scheiß“-Start – Trainer trotzdem stolz",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-stimmen-zum-2-2-bei-mainz-05-1444376",
-      "description": "Nach einem frühen 0:2-Rückstand holt der 1. FC Köln beim 2:2 in Mainz noch einen Punkt. Trainer und Spieler hadern mit dem verpatzten Start.",
-      "image": "https://static.express.de/__images/2026/12/19/d816be0f-5ad7-40b8-8396-b0a7f3257374.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-19T18:18:30+01:00",
-      "modified": "2026-12-19T18:18:30+01:00"
     }
   ]
 }
