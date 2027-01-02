@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2027-01-02T12:46:40.521481+00:00",
+  "updated": "2027-01-02T13:42:12.903997+00:00",
   "items": [
+    {
+      "title": "FC-Start ins neue Jahr: Rückkehrer und Wechsel-Kandidaten im Training",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/fc-start-in-2027-rueckkehrer-und-wechsel-kandidaten-im-training-1452752",
+      "description": "Der 1. FC Köln ist ins neue Jahr gestartet. Während mehrere Rückkehrer wieder trainieren, sollen einige Wechsel-Kandidaten den Verein verlassen.",
+      "image": "https://static.express.de/__images/2027/01/02/609a53f4-1e93-45fc-9dd9-3632f8d83aa8.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2027-01-02T14:29:24+01:00",
+      "modified": "2027-01-02T14:29:24+01:00"
+    },
     {
       "title": "Ex-Trainer buhlt um Stürmer: FC droht Transfer-Konkurrenz aus der Bundesliga",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/dem-1-fc-koeln-droht-transfer-konkurrenz-aus-der-bundesliga-1452710",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/20/66b8527a-c4fc-4fa7-8b64-1d557243f472.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-20T18:00:00+01:00",
       "modified": "2026-12-20T18:00:00+01:00"
-    },
-    {
-      "title": "„Polarisiert mit seinen Aktionen“: Wagner will FC-Profi aber nicht verändern",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/riskantes-spiel-wagner-will-fc-profi-nicht-veraendern-1444761",
-      "description": "Jahmai Simpson-Pusey zeigt beim 1. FC Köln Licht und Schatten. Trainer René Wagner will den Verteidiger trotz riskanter Aktionen nicht verändern.",
-      "image": "https://static.express.de/__images/2026/12/20/a20a5d38-56c3-455d-a687-21113f4f40f9.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-20T16:01:00+01:00",
-      "modified": "2026-12-20T16:01:00+01:00"
     }
   ]
 }
