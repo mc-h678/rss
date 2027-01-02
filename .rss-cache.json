@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2027-01-02T10:29:44.918643+00:00",
+  "updated": "2027-01-02T11:07:11.518008+00:00",
   "items": [
+    {
+      "title": "Stürmersuche beim FC: Kölner Leih-Kandidat kommt in Berlin unter",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/stuermersuche-beim-fc-leih-kandidat-kommt-bei-hertha-bsc-unter-1452697",
+      "description": "Der 1. FC Köln wurde mit Max Moerstedt in Verbindung gebracht, doch der Stürmer wechselt nun per Leihe von Hoffenheim zu Hertha BSC.",
+      "image": "https://static.express.de/__images/2027/01/02/28a0b1b9-a659-4e30-9bdb-298e54a3ad51.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2027-01-02T12:03:47+01:00",
+      "modified": "2027-01-02T12:03:47+01:00"
+    },
     {
       "title": "Kurze Winterpause: Verzicht beim FC: Welche Klubs dennoch reisen",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-verzicht-auf-winter-trainingslager-im-sueden-1452499",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/20/074c2864-61a9-499e-b8c3-83e66bc00639.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-20T12:00:11+01:00",
       "modified": "2026-12-20T12:00:11+01:00"
-    },
-    {
-      "title": "Entscheidung gefallen: FC sortiert ersten Profi aus – Wechsel im Winter",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-sortiert-waldschmidt-aus-1-1444554",
-      "description": "Der 1. FC Köln plant, sich im Winter von Luca Waldschmidt zu trennen. Der Angreifer spielt in den sportlichen Planungen des Vereins keine Rolle mehr.",
-      "image": "https://static.express.de/__images/2026/12/20/d4ac16bc-a445-4154-97f9-d5d8d8915b62.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-20T11:22:00+01:00",
-      "modified": "2026-12-20T11:22:00+01:00"
     }
   ]
 }
