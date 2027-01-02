@@ -1,7 +1,15 @@
 {
   "source": "https://www.express.de/sport/fussball/1-fc-koeln",
-  "updated": "2027-01-02T11:07:11.518008+00:00",
+  "updated": "2027-01-02T11:59:20.317252+00:00",
   "items": [
+    {
+      "title": "Ex-Trainer buhlt um Stürmer: FC droht Transfer-Konkurrenz aus der Bundesliga",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/dem-1-fc-koeln-droht-transfer-konkurrenz-aus-der-bundesliga-1452710",
+      "description": "Der 1. FC Köln sucht für die Rückrunde einen neuen Stürmer, bekommt dabei aber namhafte Konkurrenz aus der Bundesliga bei der Suche nach Verstärkung",
+      "image": "https://static.express.de/__images/2027/01/02/35234312-b2e1-4660-b772-ac79b5daab96.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
+      "published": "2027-01-02T12:36:58+01:00",
+      "modified": "2027-01-02T12:36:58+01:00"
+    },
     {
       "title": "Stürmersuche beim FC: Kölner Leih-Kandidat kommt in Berlin unter",
       "url": "https://www.express.de/sport/fussball/1-fc-koeln/stuermersuche-beim-fc-leih-kandidat-kommt-bei-hertha-bsc-unter-1452697",
@@ -633,14 +641,6 @@
       "image": "https://static.express.de/__images/2026/12/20/a20a5d38-56c3-455d-a687-21113f4f40f9.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
       "published": "2026-12-20T16:01:00+01:00",
       "modified": "2026-12-20T16:01:00+01:00"
-    },
-    {
-      "title": "Gewissheit nach MRT: FC-Verletzung hat Auswirkung auf Transfer-Plan",
-      "url": "https://www.express.de/sport/fussball/1-fc-koeln/1-fc-koeln-ragnar-ache-verletzt-auswirkung-auf-transfer-plan-1444669",
-      "description": "Nach der erneuten Muskelverletzung von Ragnar Ache plant der 1. FC Köln nun, sich auf der Stürmerposition nach Verstärkungen umzusehen.",
-      "image": "https://static.express.de/__images/2026/12/20/074c2864-61a9-499e-b8c3-83e66bc00639.jpg?w=1200&h=630&fm=jpg&fit=crop&crop=faces,entropy",
-      "published": "2026-12-20T12:00:11+01:00",
-      "modified": "2026-12-20T12:00:11+01:00"
     }
   ]
 }
